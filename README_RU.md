@@ -128,6 +128,46 @@ FTMS2ANT публикуется как CLI-приложение. Предпол�
 Модель деплоя по умолчанию — выделенный пользователь `ftms2ant` на Raspberry Pi 5 с доступом к
 `dialout`, если используется ANT USB stick.
 
+Рекомендуемый порядок деплоя:
+
+1. Собрать Linux/arm64 артефакт на машине разработки:
+
+```bash
+make release-artifacts VERSION=1.0.0
+```
+
+2. Скопировать бинарник, sample config и systemd unit на Pi:
+
+```bash
+scp dist/ftms2ant-linux-arm64 pi:/tmp/ftms2ant
+scp deploy/config/ftms2ant.example.yaml pi:/tmp/config.yaml
+scp deploy/systemd/ftms2ant.service pi:/tmp/ftms2ant.service
+```
+
+3. Установить сервисного пользователя, файлы и unit на Pi:
+
+```bash
+sudo groupadd --system ftms2ant || true
+sudo useradd --system --gid ftms2ant --groups dialout --home /var/lib/ftms2ant --create-home --shell /usr/sbin/nologin ftms2ant || true
+sudo install -d -m 0755 /etc/ftms2ant /var/lib/ftms2ant /var/lib/ftms2ant/reports
+sudo chown -R ftms2ant:ftms2ant /var/lib/ftms2ant
+sudo install -m 0755 /tmp/ftms2ant /usr/local/bin/ftms2ant
+sudo install -m 0644 /tmp/ftms2ant.service /etc/systemd/system/ftms2ant.service
+sudo install -m 0644 /tmp/config.yaml /etc/ftms2ant/config.yaml
+sudo systemctl daemon-reload
+sudo systemctl enable --now ftms2ant
+```
+
+4. Для live ANT+ broadcasting положить network key в `/etc/ftms2ant/antplus-network.key`, выставить `ant.mode: "antplus"` и использовать абсолютный `service.report_dir`, например `/var/lib/ftms2ant/reports`.
+
+5. Для обновления заменить `/usr/local/bin/ftms2ant`, затем выполнить:
+
+```bash
+sudo systemctl restart ftms2ant
+sudo systemctl status ftms2ant --no-pager
+journalctl -u ftms2ant -n 50 --no-pager
+```
+
 ## Безопасность и лицензия
 
 - Политика безопасности: `SECURITY_RU.md`
