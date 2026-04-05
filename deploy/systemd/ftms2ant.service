@@ -17,7 +17,7 @@ NoNewPrivileges=true
 PrivateTmp=true
 ProtectSystem=strict
 ProtectHome=true
-ReadWritePaths=/var/lib/ftms2ant /etc/ftms2ant
+ReadWritePaths=/var/lib/ftms2ant
 
 [Install]
 WantedBy=multi-user.target

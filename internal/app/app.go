@@ -52,10 +52,11 @@ func Run(ctx context.Context, cfg config.Config, logger *logx.Logger) error {
 	go runBroadcaster(ctx, sender, tracker, scheduler, info, reporter, broadcastErrCh)
 
 	updates := make(chan ftms.Packet, 64)
+	streamEvents := make(chan ble.StreamEvent, 8)
 	streamer := ble.NewStreamer(cfg, logger, tracer)
 	streamErrCh := make(chan error, 1)
 	go func() {
-		streamErrCh <- streamer.Stream(ctx, updates)
+		streamErrCh <- streamer.Stream(ctx, updates, streamEvents)
 	}()
 
 	for {
@@ -69,6 +70,12 @@ func Run(ctx context.Context, cfg config.Config, logger *logx.Logger) error {
 				return nil
 			}
 			return err
+		case event := <-streamEvents:
+			if event.Kind != ble.StreamEventDisconnected {
+				continue
+			}
+			snapshot := tracker.MarkDisconnected(event.At)
+			reporter.Observe(snapshot)
 		case packet := <-updates:
 			snapshot := tracker.Apply(time.UnixMicro(packet.TimestampMicros), packet.Update)
 			reporter.Observe(snapshot)

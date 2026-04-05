@@ -35,6 +35,13 @@ type Streamer struct {
 	tracer Tracer
 }
 
+type StreamEvent struct {
+	Kind string
+	At   time.Time
+}
+
+const StreamEventDisconnected = "disconnected"
+
 func NewStreamer(cfg config.Config, logger *logx.Logger, tracer Tracer) *Streamer {
 	if tracer == nil {
 		tracer = noopTracer{}
@@ -42,7 +49,7 @@ func NewStreamer(cfg config.Config, logger *logx.Logger, tracer Tracer) *Streame
 	return &Streamer{cfg: cfg, logger: logger, tracer: tracer}
 }
 
-func (s *Streamer) Stream(ctx context.Context, updates chan<- ftms.Packet) error {
+func (s *Streamer) Stream(ctx context.Context, updates chan<- ftms.Packet, events chan<- StreamEvent) error {
 	adapter, err := newAdapter(s.cfg.BLE.Adapter)
 	if err != nil {
 		s.tracer.Record(TraceEvent{
@@ -94,6 +101,10 @@ func (s *Streamer) Stream(ctx context.Context, updates chan<- ftms.Packet) error
 			if ctx.Err() != nil {
 				return nil
 			}
+			sendStreamEvent(events, StreamEvent{
+				Kind: StreamEventDisconnected,
+				At:   time.Now(),
+			})
 			s.logger.Warnf("BLE stream error: %v", err)
 			s.tracer.Record(TraceEvent{
 				Kind:    "stream.error",
@@ -108,6 +119,16 @@ func (s *Streamer) Stream(ctx context.Context, updates chan<- ftms.Packet) error
 			}
 			continue
 		}
+	}
+}
+
+func sendStreamEvent(events chan<- StreamEvent, event StreamEvent) {
+	if events == nil {
+		return
+	}
+	select {
+	case events <- event:
+	default:
 	}
 }
 

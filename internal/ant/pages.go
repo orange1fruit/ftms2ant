@@ -28,6 +28,7 @@ type DeviceInfo struct {
 }
 
 func EncodePage(page byte, snapshot metrics.Snapshot, info DeviceInfo) [8]byte {
+	snapshot = snapshotForBroadcast(snapshot)
 	switch page {
 	case pageGeneralFEData:
 		return encodeGeneralFEData(snapshot)
@@ -46,6 +47,32 @@ func EncodePage(page byte, snapshot metrics.Snapshot, info DeviceInfo) [8]byte {
 	default:
 		return [8]byte{page, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF}
 	}
+}
+
+func snapshotForBroadcast(snapshot metrics.Snapshot) metrics.Snapshot {
+	if snapshot.Connected {
+		return snapshot
+	}
+
+	snapshot.State = metrics.StateReady
+	snapshot.ElapsedSeconds = 0
+	snapshot.DistanceMeters = 0
+	snapshot.HasDistance = false
+	snapshot.StrokeRateSPM = 0
+	snapshot.HasStrokeRate = false
+	snapshot.StrokeCount = 0
+	snapshot.HasStrokeCount = false
+	snapshot.PaceSecondsPer500 = 0
+	snapshot.HasPace = false
+	snapshot.PowerWatts = 0
+	snapshot.HasPower = false
+	snapshot.CaloriesKCal = 0
+	snapshot.HasCalories = false
+	snapshot.ResistanceLevel = 0
+	snapshot.HasResistance = false
+	snapshot.HeartRateBPM = 0
+	snapshot.HasHeartRate = false
+	return snapshot
 }
 
 func encodeGeneralFEData(snapshot metrics.Snapshot) [8]byte {

@@ -70,7 +70,10 @@ func (t *Transport) WaitFor(ctx context.Context, fn func(Message) bool) (Message
 		select {
 		case <-ctx.Done():
 			return Message{}, ctx.Err()
-		case err := <-t.errs:
+		case err, ok := <-t.errs:
+			if !ok {
+				return Message{}, io.EOF
+			}
 			return Message{}, err
 		case msg, ok := <-t.rx:
 			if !ok {
@@ -94,12 +97,13 @@ func (t *Transport) Close() error {
 }
 
 func (t *Transport) readLoop() {
+	defer close(t.rx)
+	defer close(t.errs)
+
 	reader := bufio.NewReader(t.port)
 	for {
 		select {
 		case <-t.closed:
-			close(t.rx)
-			close(t.errs)
 			return
 		default:
 		}
@@ -108,13 +112,11 @@ func (t *Transport) readLoop() {
 		if err != nil {
 			select {
 			case <-t.closed:
-				close(t.rx)
-				close(t.errs)
 				return
 			case t.errs <- err:
 			default:
 			}
-			continue
+			return
 		}
 
 		msg, err := DecodeMessage(frame)
@@ -127,8 +129,6 @@ func (t *Transport) readLoop() {
 		}
 		select {
 		case <-t.closed:
-			close(t.rx)
-			close(t.errs)
 			return
 		case t.rx <- msg:
 		}

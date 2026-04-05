@@ -72,6 +72,12 @@ func (r *sessionReporter) Observe(snapshot metrics.Snapshot) {
 			r.persistReport("finished")
 		}
 	case metrics.StateReady:
+		if !snapshot.Connected && r.active && r.session != nil {
+			r.active = false
+			r.finished = true
+			r.logProgress("workout interrupted", r.session.lastSnapshot)
+			r.persistReport("interrupted")
+		}
 		r.active = false
 		r.finished = false
 		if !r.active {

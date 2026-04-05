@@ -93,6 +93,7 @@ func TestSchedulerHonorsQueuedPage(t *testing.T) {
 
 func TestEncodeSpecificRowerDataUsesSpecLayout(t *testing.T) {
 	snapshot := metrics.Snapshot{
+		Connected:      true,
 		State:          metrics.StateInUse,
 		StrokeCount:    513,
 		HasStrokeCount: true,
@@ -120,6 +121,56 @@ func TestEncodeSpecificRowerDataUsesSpecLayout(t *testing.T) {
 	}
 	if want := buildStateField(metrics.StateInUse, 0x01); page[7] != want {
 		t.Fatalf("state/capability byte = 0x%02X, want 0x%02X", page[7], want)
+	}
+}
+
+func TestEncodePageClearsWorkoutMetricsWhenDisconnected(t *testing.T) {
+	snapshot := metrics.Snapshot{
+		State:             metrics.StateInUse,
+		ElapsedSeconds:    42,
+		DistanceMeters:    321,
+		HasDistance:       true,
+		StrokeRateSPM:     29,
+		HasStrokeRate:     true,
+		StrokeCount:       88,
+		HasStrokeCount:    true,
+		PaceSecondsPer500: 124,
+		HasPace:           true,
+		PowerWatts:        177,
+		HasPower:          true,
+		HeartRateBPM:      156,
+		HasHeartRate:      true,
+	}
+
+	general := EncodePage(pageGeneralFEData, snapshot, DeviceInfo{})
+	if general[2] != 0 {
+		t.Fatalf("elapsed byte = %d, want 0", general[2])
+	}
+	if general[3] != 0 {
+		t.Fatalf("distance byte = %d, want 0", general[3])
+	}
+	if got := binary.LittleEndian.Uint16(general[4:6]); got != 0xFFFF {
+		t.Fatalf("speed = 0x%04X, want 0xFFFF", got)
+	}
+	if general[6] != 0xFF {
+		t.Fatalf("heart rate byte = 0x%02X, want 0xFF", general[6])
+	}
+	if want := buildStateField(metrics.StateReady, capabilityDistance); general[7] != want {
+		t.Fatalf("state/capability byte = 0x%02X, want 0x%02X", general[7], want)
+	}
+
+	rower := EncodePage(pageSpecificRowerData, snapshot, DeviceInfo{})
+	if rower[3] != 0xFF {
+		t.Fatalf("stroke count byte = 0x%02X, want 0xFF", rower[3])
+	}
+	if rower[4] != 0xFF {
+		t.Fatalf("stroke rate byte = 0x%02X, want 0xFF", rower[4])
+	}
+	if got := binary.LittleEndian.Uint16(rower[5:7]); got != 0xFFFF {
+		t.Fatalf("power = 0x%04X, want 0xFFFF", got)
+	}
+	if want := buildStateField(metrics.StateReady, 0x00); rower[7] != want {
+		t.Fatalf("state/capability byte = 0x%02X, want 0x%02X", rower[7], want)
 	}
 }
 

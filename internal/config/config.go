@@ -1,7 +1,9 @@
 package config
 
 import (
+	"bytes"
 	"fmt"
+	"net"
 	"os"
 	"path/filepath"
 	"strings"
@@ -80,7 +82,9 @@ func LoadFile(path string) (Config, error) {
 	if err != nil {
 		return Config{}, fmt.Errorf("read config %s: %w", path, err)
 	}
-	if err := yaml.Unmarshal(data, &cfg); err != nil {
+	decoder := yaml.NewDecoder(bytes.NewReader(data))
+	decoder.KnownFields(true)
+	if err := decoder.Decode(&cfg); err != nil {
 		return Config{}, fmt.Errorf("parse config %s: %w", path, err)
 	}
 
@@ -138,6 +142,11 @@ func (c *Config) Normalize(baseDir string) {
 	if c.ANT.NetworkKeyFile != "" && !filepath.IsAbs(c.ANT.NetworkKeyFile) && baseDir != "" {
 		c.ANT.NetworkKeyFile = filepath.Join(baseDir, c.ANT.NetworkKeyFile)
 	}
+	if c.BLE.DeviceAddress != "" {
+		if canonical, err := canonicalMAC(c.BLE.DeviceAddress); err == nil {
+			c.BLE.DeviceAddress = canonical
+		}
+	}
 }
 
 func (c Config) Validate() error {
@@ -151,15 +160,25 @@ func (c Config) Validate() error {
 		return fmt.Errorf("ant.network_key_file is required in antplus mode")
 	}
 	if c.BLE.DeviceAddress != "" {
-		clean := strings.ReplaceAll(c.BLE.DeviceAddress, ":", "")
-		if len(clean) != 12 {
-			return fmt.Errorf("ble.device_address must be a MAC address, got %q", c.BLE.DeviceAddress)
+		if _, err := canonicalMAC(c.BLE.DeviceAddress); err != nil {
+			return fmt.Errorf("ble.device_address must be a MAC address, got %q: %w", c.BLE.DeviceAddress, err)
 		}
 	}
 	if _, err := logx.ParseLevel(c.Service.LogLevel); err != nil {
 		return err
 	}
 	return nil
+}
+
+func canonicalMAC(value string) (string, error) {
+	hw, err := net.ParseMAC(strings.TrimSpace(value))
+	if err != nil {
+		return "", err
+	}
+	if len(hw) != 6 {
+		return "", fmt.Errorf("expected 6-byte MAC address, got %d bytes", len(hw))
+	}
+	return hw.String(), nil
 }
 
 func SampleYAML() string {

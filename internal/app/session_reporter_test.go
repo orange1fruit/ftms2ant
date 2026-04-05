@@ -174,3 +174,65 @@ func TestSessionReporterWritesDryRunReport(t *testing.T) {
 		t.Fatalf("expected report path in logs:\n%s", buf.String())
 	}
 }
+
+func TestSessionReporterWritesInterruptedReportOnDisconnect(t *testing.T) {
+	var buf bytes.Buffer
+	base := log.New(&buf, "", 0)
+	logger, err := logx.New(base, "info")
+	if err != nil {
+		t.Fatalf("create logger: %v", err)
+	}
+
+	reportDir := t.TempDir()
+	reporter := newSessionReporter(logger, true, reportDir, debugArtifacts{})
+	now := time.Unix(1_700_000_100, 0)
+
+	reporter.Observe(metrics.Snapshot{
+		Timestamp:         now,
+		Connected:         true,
+		State:             metrics.StateInUse,
+		ElapsedSeconds:    9,
+		DistanceMeters:    72,
+		HasDistance:       true,
+		StrokeRateSPM:     24,
+		HasStrokeRate:     true,
+		StrokeCount:       11,
+		HasStrokeCount:    true,
+		PaceSecondsPer500: 128,
+		HasPace:           true,
+		PowerWatts:        134,
+		HasPower:          true,
+	})
+	reporter.Observe(metrics.Snapshot{
+		Timestamp: now.Add(2 * time.Second),
+		State:     metrics.StateReady,
+		Connected: false,
+	})
+
+	entries, err := os.ReadDir(reportDir)
+	if err != nil {
+		t.Fatalf("read report dir: %v", err)
+	}
+	if len(entries) != 1 {
+		t.Fatalf("expected 1 report, got %d", len(entries))
+	}
+
+	content, err := os.ReadFile(filepath.Join(reportDir, entries[0].Name()))
+	if err != nil {
+		t.Fatalf("read report: %v", err)
+	}
+	text := string(content)
+	for _, expected := range []string{
+		"Status: `interrupted`",
+		"| Distance | 72m |",
+		"| Strokes | 11 |",
+		"| Avg power | 134W |",
+	} {
+		if !strings.Contains(text, expected) {
+			t.Fatalf("missing %q in report:\n%s", expected, text)
+		}
+	}
+	if !strings.Contains(buf.String(), "[INFO] workout interrupted:") {
+		t.Fatalf("expected interrupted log in output:\n%s", buf.String())
+	}
+}
