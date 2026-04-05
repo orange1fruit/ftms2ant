@@ -30,3 +30,16 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Local project artifacts
+.DS_Store
+.cache/
+.idea/
+.tools/
+.venv/
+.example/
+bin/
+dist/
+reports/
+/ftms2ant
+/ftmsscan

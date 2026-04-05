@@ -1,0 +1,27 @@
+version: "2"
+
+run:
+  go: "1.26"
+  tests: true
+
+linters:
+  default: none
+  enable:
+    - errcheck
+    - govet
+    - ineffassign
+    - revive
+    - staticcheck
+    - unused
+  settings:
+    revive:
+      rules:
+        - name: empty-block
+        - name: superfluous-else
+        - name: unexported-return
+        - name: unused-parameter
+        - name: var-naming
+
+issues:
+  max-issues-per-linter: 0
+  max-same-issues: 0

@@ -1,0 +1,27 @@
+ble:
+  adapter: "hci0"
+  device_address: ""
+  name_prefixes:
+    - "FS-"
+    - "FitShow"
+    - "QW"
+    - "ROW"
+
+ftms:
+  auto_start_on_idle: true
+
+ant:
+  serial_path: "/dev/ttyUSB0"
+  baud_rate: 115200
+  mode: "dry-run"
+  network_key_file: "/etc/ftms2ant/antplus-network.key"
+  device_number: 45001
+  transmission_type: 0x05
+  manufacturer_id: 255
+  product_id: 1
+  hardware_version: 1
+  software_version: 1
+
+service:
+  log_level: "info"
+  report_dir: "reports"

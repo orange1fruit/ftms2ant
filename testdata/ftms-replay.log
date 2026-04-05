@@ -1,0 +1,1006 @@
+[16:53:17.0750] Normal: Scanner On.
+[16:53:17.1240] Normal: Device Scanned.
+[16:53:17.1250] Debug: [Callback] centralManager(central, didDiscover: peripheral, advertisementData: ["kCBAdvDataServiceData": {
+    1826 = {length = 3, bytes = 0x011000};
+}, "kCBAdvDataLocalName": FS-FC2463, "kCBAdvDataServiceUUIDs": <__NSArrayM 0x110367120>(
+1826,
+FFF0
+)
+, "kCBAdvDataTimestamp": 777649997.1210901, "kCBAdvDataRxSecondaryPHY": 0, "kCBAdvDataRxPrimaryPHY": 129, "kCBAdvDataIsConnectable": 1], rssi: -75)
+[16:53:17.2290] Normal: -79 dBm
+[16:53:17.2290] Normal: 153.67 ms
+[16:53:17.6470] Normal: -78 dBm
+[16:53:17.6470] Normal: 417.74 ms
+[16:53:17.8480] Normal: -79 dBm
+[16:53:17.8480] Normal: 200.75 ms
+[16:53:17.9570] Normal: -75 dBm
+[16:53:17.9570] Normal: 109.12 ms
+[16:53:18.1260] Normal: Appearance changed from Generic to Fitness.
+[16:53:18.2140] Normal: -91 dBm
+[16:53:18.2140] Normal: 211.93 ms
+[16:53:18.2140] Normal: -92 dBm
+[16:53:18.2140] Normal: 212.74 ms
+[16:53:18.4810] Normal: -72 dBm
+[16:53:18.4810] Normal: 310.77 ms
+[16:53:18.7930] Normal: -73 dBm
+[16:53:18.7930] Normal: 312.57 ms
+[16:53:18.8970] Normal: -69 dBm
+[16:53:18.8970] Normal: 104.56 ms
+[16:53:19.0080] Normal: -69 dBm
+[16:53:19.0080] Normal: 110.32 ms
+[16:53:19.1140] Normal: -67 dBm
+[16:53:19.1140] Normal: 105.83 ms
+[16:53:19.3260] Normal: -67 dBm
+[16:53:19.3260] Normal: 212.11 ms
+[16:53:19.4280] Normal: -72 dBm
+[16:53:19.4280] Normal: 101.99 ms
+[16:53:19.5320] Normal: -70 dBm
+[16:53:19.5320] Normal: 104.13 ms
+[16:53:19.7460] Normal: -69 dBm
+[16:53:19.7460] Normal: 213.84 ms
+[16:53:19.9650] Normal: -70 dBm
+[16:53:19.9650] Normal: 218.89 ms
+[16:53:20.1770] Normal: -73 dBm
+[16:53:20.1770] Normal: 212.47 ms
+[16:53:20.2850] Normal: -71 dBm
+[16:53:20.2850] Normal: 107.89 ms
+[16:53:20.5020] Normal: -65 dBm
+[16:53:20.5020] Normal: 217.15 ms
+[16:53:20.6100] Normal: -65 dBm
+[16:53:20.6100] Normal: 108.15 ms
+[16:53:20.7150] Normal: -72 dBm
+[16:53:20.7160] Normal: 105.38 ms
+[16:53:20.8160] Normal: -72 dBm
+[16:53:20.8160] Normal: 100.57 ms
+[16:53:20.9200] Normal: -69 dBm
+[16:53:20.9200] Normal: 103.91 ms
+[16:53:21.0270] Normal: -70 dBm
+[16:53:21.0270] Normal: 106.46 ms
+[16:53:21.1350] Normal: -68 dBm
+[16:53:21.1350] Normal: 100.94 ms
+[16:53:21.1350] Normal: -68 dBm
+[16:53:21.1350] Normal: 101.52 ms
+[16:53:21.1350] Normal: -72 dBm
+[16:53:21.1350] Normal: 102.15 ms
+[16:53:21.3330] Normal: -69 dBm
+[16:53:21.3330] Normal: 204.35 ms
+[16:53:21.4430] Normal: -64 dBm
+[16:53:21.4430] Normal: 110.21 ms
+[16:53:21.6500] Normal: -65 dBm
+[16:53:21.6500] Normal: 207.18 ms
+[16:53:21.8680] Normal: -62 dBm
+[16:53:21.8680] Normal: 217.85 ms
+[16:53:21.9740] Normal: -62 dBm
+[16:53:21.9740] Normal: 105.56 ms
+[16:53:22.0810] Normal: -61 dBm
+[16:53:22.0810] Normal: 107.47 ms
+[16:53:22.1900] Normal: -64 dBm
+[16:53:22.1900] Normal: 109.32 ms
+[16:53:22.4010] Normal: -61 dBm
+[16:53:22.4010] Normal: 210.53 ms
+[16:53:22.5080] Normal: -60 dBm
+[16:53:22.5080] Normal: 106.35 ms
+[16:53:22.6080] Normal: -62 dBm
+[16:53:22.6080] Normal: 100.75 ms
+[16:53:22.7670] Verbose: Connecting...
+[16:53:22.7670] Debug: cbCentralManager.connect()
+[16:53:22.7690] Normal: -61 dBm
+[16:53:22.7690] Normal: 100.86 ms
+[16:53:22.7690] Normal: -61 dBm
+[16:53:22.7690] Normal: 101.53 ms
+[16:53:22.8160] Normal: -61 dBm
+[16:53:22.8160] Normal: 106.20 ms
+[16:53:22.9160] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[16:53:22.9160] Normal: Connected.
+[16:53:22.9160] Verbose: Discovering Services...
+[16:53:22.9160] Debug: peripheral.discoverServices(nil)
+[16:53:23.3200] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[16:53:23.3200] Normal: Discovered Device Information, Battery Service, Texas Instruments Over-the-Air Download (OAD) Service, FFF0, and Fitness Machine Services.
+[16:53:23.3200] Verbose: Discovering Characteristics for Device Information...
+[16:53:23.3200] Debug: peripheral.discoverCharacteristics(nil, for: 180A)
+[16:53:23.3200] Verbose: Discovering Characteristics for Battery Service...
+[16:53:23.3200] Debug: peripheral.discoverCharacteristics(nil, for: 180F)
+[16:53:23.3200] Verbose: Discovering Characteristics for Texas Instruments Over-the-Air Download (OAD) Service...
+[16:53:23.3200] Debug: peripheral.discoverCharacteristics(nil, for: F000FFC0-0451-4000-B000-000000000000)
+[16:53:23.3210] Verbose: Discovering Characteristics for FFF0...
+[16:53:23.3210] Debug: peripheral.discoverCharacteristics(nil, for: FFF0)
+[16:53:23.3210] Verbose: Discovering Characteristics for Fitness Machine...
+[16:53:23.3210] Debug: peripheral.discoverCharacteristics(nil, for: 1826)
+[16:53:23.3660] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180A, error: nil)
+[16:53:23.3660] Verbose: Discovering Descriptors for Characteristic Manufacturer Name String...
+[16:53:23.3660] Debug: peripheral.discoverDescriptors(for: 2A29)
+[16:53:23.3660] Verbose: Discovering Descriptors for Characteristic Model Number String...
+[16:53:23.3660] Debug: peripheral.discoverDescriptors(for: 2A24)
+[16:53:23.3660] Verbose: Discovering Descriptors for Characteristic Serial Number String...
+[16:53:23.3660] Debug: peripheral.discoverDescriptors(for: 2A25)
+[16:53:23.3660] Verbose: Discovering Descriptors for Characteristic Hardware Revision String...
+[16:53:23.3660] Debug: peripheral.discoverDescriptors(for: 2A27)
+[16:53:23.3660] Verbose: Discovering Descriptors for Characteristic Firmware Revision String...
+[16:53:23.3660] Debug: peripheral.discoverDescriptors(for: 2A26)
+[16:53:23.3660] Verbose: Discovering Descriptors for Characteristic Software Revision String...
+[16:53:23.3660] Debug: peripheral.discoverDescriptors(for: 2A28)
+[16:53:23.3660] Verbose: Discovering Descriptors for Characteristic System ID...
+[16:53:23.3670] Debug: peripheral.discoverDescriptors(for: 2A23)
+[16:53:23.3670] Verbose: Discovering Descriptors for Characteristic IEEE 11073-20601 Regulatory Certification Data List...
+[16:53:23.3670] Debug: peripheral.discoverDescriptors(for: 2A2A)
+[16:53:23.3670] Verbose: Discovering Descriptors for Characteristic PnP ID...
+[16:53:23.3670] Debug: peripheral.discoverDescriptors(for: 2A50)
+[16:53:23.3670] Normal: Discovered Manufacturer Name String, Model Number String, Serial Number String, Hardware Revision String, Firmware Revision String, Software Revision String, System ID, IEEE 11073-20601 Regulatory Certification Data List, and PnP ID Characteristics for Service Device Information.
+[16:53:23.4090] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180F, error: nil)
+[16:53:23.4090] Verbose: Discovering Descriptors for Characteristic Battery Level...
+[16:53:23.4090] Debug: peripheral.discoverDescriptors(for: 2A19)
+[16:53:23.4090] Normal: Discovered Battery Level Characteristics for Service Battery Service.
+[16:53:23.5010] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: F000FFC0-0451-4000-B000-000000000000, error: nil)
+[16:53:23.5010] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Identify...
+[16:53:23.5010] Debug: peripheral.discoverDescriptors(for: F000FFC1-0451-4000-B000-000000000000)
+[16:53:23.5020] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Block...
+[16:53:23.5020] Debug: peripheral.discoverDescriptors(for: F000FFC2-0451-4000-B000-000000000000)
+[16:53:23.5030] Normal: Discovered Texas Instruments Image Identify and Texas Instruments Image Block Characteristics for Service Texas Instruments Over-the-Air Download (OAD) Service.
+[16:53:23.5460] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: FFF0, error: nil)
+[16:53:23.5460] Verbose: Discovering Descriptors for Characteristic FFF2...
+[16:53:23.5470] Debug: peripheral.discoverDescriptors(for: FFF2)
+[16:53:23.5470] Verbose: Discovering Descriptors for Characteristic FFF1...
+[16:53:23.5470] Debug: peripheral.discoverDescriptors(for: FFF1)
+[16:53:23.5480] Normal: Discovered FFF2 and FFF1 Characteristics for Service FFF0.
+[16:53:23.5910] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 1826, error: nil)
+[16:53:23.5920] Verbose: Discovering Descriptors for Characteristic Fitness Machine Feature...
+[16:53:23.5920] Debug: peripheral.discoverDescriptors(for: 2ACC)
+[16:53:23.5920] Verbose: Discovering Descriptors for Characteristic Fitness Machine Control Point...
+[16:53:23.5920] Debug: peripheral.discoverDescriptors(for: 2AD9)
+[16:53:23.5920] Verbose: Discovering Descriptors for Characteristic Rower Data...
+[16:53:23.5930] Debug: peripheral.discoverDescriptors(for: 2AD1)
+[16:53:23.5930] Verbose: Discovering Descriptors for Characteristic Training Status...
+[16:53:23.5930] Debug: peripheral.discoverDescriptors(for: 2AD3)
+[16:53:23.5930] Verbose: Discovering Descriptors for Characteristic Fitness Machine Status...
+[16:53:23.5930] Debug: peripheral.discoverDescriptors(for: 2ADA)
+[16:53:23.5930] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A29, error: nil)
+[16:53:23.5940] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A24, error: nil)
+[16:53:23.5950] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A25, error: nil)
+[16:53:23.5950] Normal: Discovered Fitness Machine Feature, Fitness Machine Control Point, Rower Data, Training Status, and Fitness Machine Status Characteristics for Service Fitness Machine.
+[16:53:23.5950] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A27, error: nil)
+[16:53:23.5950] Normal: Manufacturer Name String has no Descriptors.
+[16:53:23.5960] Normal: Model Number String has no Descriptors.
+[16:53:23.5960] Normal: Serial Number String has no Descriptors.
+[16:53:23.5960] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A26, error: nil)
+[16:53:23.5960] Normal: Hardware Revision String has no Descriptors.
+[16:53:23.5970] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A28, error: nil)
+[16:53:23.5970] Normal: Firmware Revision String has no Descriptors.
+[16:53:23.5970] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A23, error: nil)
+[16:53:23.5970] Normal: Software Revision String has no Descriptors.
+[16:53:23.5980] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A2A, error: nil)
+[16:53:23.5980] Normal: System ID has no Descriptors.
+[16:53:23.5980] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A50, error: nil)
+[16:53:23.5980] Normal: IEEE 11073-20601 Regulatory Certification Data List has no Descriptors.
+[16:53:23.5980] Normal: PnP ID has no Descriptors.
+[16:53:23.6350] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A19, error: nil)
+[16:53:23.6360] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Battery Level
+[16:53:23.6810] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC1-0451-4000-B000-000000000000, error: nil)
+[16:53:23.6820] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Identify
+[16:53:23.7260] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC2-0451-4000-B000-000000000000, error: nil)
+[16:53:23.7270] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF2, error: nil)
+[16:53:23.7270] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Block
+[16:53:23.7280] Normal: FFF2 has no Descriptors.
+[16:53:23.7710] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF1, error: nil)
+[16:53:23.7720] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ACC, error: nil)
+[16:53:23.7730] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic FFF1
+[16:53:23.7730] Normal: Fitness Machine Feature has no Descriptors.
+[16:53:23.8610] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD9, error: nil)
+[16:53:23.8620] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Control Point
+[16:53:23.9510] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD1, error: nil)
+[16:53:23.9520] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Rower Data
+[16:53:24.0410] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD3, error: nil)
+[16:53:24.0420] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Training Status
+[16:53:24.0860] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ADA, error: nil)
+[16:53:24.0860] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Status
+[16:54:54.7130] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: The connection has timed out unexpectedly.)
+[16:54:54.7130] Normal: Disconnected.
+[16:55:17.0870] Normal: Scanner Off.
+[16:55:44.3610] Verbose: Connecting...
+[16:55:44.3610] Debug: cbCentralManager.connect()
+[16:55:55.5760] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[16:55:55.5760] Normal: Connected.
+[16:55:55.5760] Verbose: Discovering Services...
+[16:55:55.5760] Debug: peripheral.discoverServices(nil)
+[16:55:56.0520] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[16:55:56.0520] Normal: Discovered Device Information, Battery Service, Texas Instruments Over-the-Air Download (OAD) Service, FFF0, and Fitness Machine Services.
+[16:55:56.0520] Verbose: Discovering Characteristics for Device Information...
+[16:55:56.0530] Debug: peripheral.discoverCharacteristics(nil, for: 180A)
+[16:55:56.0530] Verbose: Discovering Characteristics for Battery Service...
+[16:55:56.0530] Debug: peripheral.discoverCharacteristics(nil, for: 180F)
+[16:55:56.0530] Verbose: Discovering Characteristics for Texas Instruments Over-the-Air Download (OAD) Service...
+[16:55:56.0530] Debug: peripheral.discoverCharacteristics(nil, for: F000FFC0-0451-4000-B000-000000000000)
+[16:55:56.0530] Verbose: Discovering Characteristics for FFF0...
+[16:55:56.0530] Debug: peripheral.discoverCharacteristics(nil, for: FFF0)
+[16:55:56.0530] Verbose: Discovering Characteristics for Fitness Machine...
+[16:55:56.0530] Debug: peripheral.discoverCharacteristics(nil, for: 1826)
+[16:55:56.1120] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180A, error: nil)
+[16:55:56.1120] Verbose: Discovering Descriptors for Characteristic Manufacturer Name String...
+[16:55:56.1120] Debug: peripheral.discoverDescriptors(for: 2A29)
+[16:55:56.1120] Verbose: Discovering Descriptors for Characteristic Model Number String...
+[16:55:56.1120] Debug: peripheral.discoverDescriptors(for: 2A24)
+[16:55:56.1120] Verbose: Discovering Descriptors for Characteristic Serial Number String...
+[16:55:56.1130] Debug: peripheral.discoverDescriptors(for: 2A25)
+[16:55:56.1130] Verbose: Discovering Descriptors for Characteristic Hardware Revision String...
+[16:55:56.1130] Debug: peripheral.discoverDescriptors(for: 2A27)
+[16:55:56.1130] Verbose: Discovering Descriptors for Characteristic Firmware Revision String...
+[16:55:56.1130] Debug: peripheral.discoverDescriptors(for: 2A26)
+[16:55:56.1130] Verbose: Discovering Descriptors for Characteristic Software Revision String...
+[16:55:56.1130] Debug: peripheral.discoverDescriptors(for: 2A28)
+[16:55:56.1130] Verbose: Discovering Descriptors for Characteristic System ID...
+[16:55:56.1130] Debug: peripheral.discoverDescriptors(for: 2A23)
+[16:55:56.1130] Verbose: Discovering Descriptors for Characteristic IEEE 11073-20601 Regulatory Certification Data List...
+[16:55:56.1130] Debug: peripheral.discoverDescriptors(for: 2A2A)
+[16:55:56.1130] Verbose: Discovering Descriptors for Characteristic PnP ID...
+[16:55:56.1130] Debug: peripheral.discoverDescriptors(for: 2A50)
+[16:55:56.1150] Normal: Discovered Manufacturer Name String, Model Number String, Serial Number String, Hardware Revision String, Firmware Revision String, Software Revision String, System ID, IEEE 11073-20601 Regulatory Certification Data List, and PnP ID Characteristics for Service Device Information.
+[16:55:56.1710] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180F, error: nil)
+[16:55:56.1710] Verbose: Discovering Descriptors for Characteristic Battery Level...
+[16:55:56.1710] Debug: peripheral.discoverDescriptors(for: 2A19)
+[16:55:56.1720] Normal: Discovered Battery Level Characteristics for Service Battery Service.
+[16:55:56.2910] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: F000FFC0-0451-4000-B000-000000000000, error: nil)
+[16:55:56.2920] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Identify...
+[16:55:56.2920] Debug: peripheral.discoverDescriptors(for: F000FFC1-0451-4000-B000-000000000000)
+[16:55:56.2920] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Block...
+[16:55:56.2920] Debug: peripheral.discoverDescriptors(for: F000FFC2-0451-4000-B000-000000000000)
+[16:55:56.2930] Normal: Discovered Texas Instruments Image Identify and Texas Instruments Image Block Characteristics for Service Texas Instruments Over-the-Air Download (OAD) Service.
+[16:55:56.3520] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: FFF0, error: nil)
+[16:55:56.3530] Verbose: Discovering Descriptors for Characteristic FFF2...
+[16:55:56.3530] Debug: peripheral.discoverDescriptors(for: FFF2)
+[16:55:56.3530] Verbose: Discovering Descriptors for Characteristic FFF1...
+[16:55:56.3540] Debug: peripheral.discoverDescriptors(for: FFF1)
+[16:55:56.3550] Normal: Discovered FFF2 and FFF1 Characteristics for Service FFF0.
+[16:55:56.4110] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 1826, error: nil)
+[16:55:56.4110] Verbose: Discovering Descriptors for Characteristic Fitness Machine Feature...
+[16:55:56.4110] Debug: peripheral.discoverDescriptors(for: 2ACC)
+[16:55:56.4110] Verbose: Discovering Descriptors for Characteristic Fitness Machine Control Point...
+[16:55:56.4110] Debug: peripheral.discoverDescriptors(for: 2AD9)
+[16:55:56.4110] Verbose: Discovering Descriptors for Characteristic Rower Data...
+[16:55:56.4110] Debug: peripheral.discoverDescriptors(for: 2AD1)
+[16:55:56.4110] Verbose: Discovering Descriptors for Characteristic Training Status...
+[16:55:56.4110] Debug: peripheral.discoverDescriptors(for: 2AD3)
+[16:55:56.4110] Verbose: Discovering Descriptors for Characteristic Fitness Machine Status...
+[16:55:56.4110] Debug: peripheral.discoverDescriptors(for: 2ADA)
+[16:55:56.4110] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A29, error: nil)
+[16:55:56.4120] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A24, error: nil)
+[16:55:56.4120] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A25, error: nil)
+[16:55:56.4120] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A27, error: nil)
+[16:55:56.4130] Normal: Discovered Fitness Machine Feature, Fitness Machine Control Point, Rower Data, Training Status, and Fitness Machine Status Characteristics for Service Fitness Machine.
+[16:55:56.4130] Normal: Manufacturer Name String has no Descriptors.
+[16:55:56.4130] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A26, error: nil)
+[16:55:56.4130] Normal: Model Number String has no Descriptors.
+[16:55:56.4130] Normal: Serial Number String has no Descriptors.
+[16:55:56.4130] Normal: Hardware Revision String has no Descriptors.
+[16:55:56.4130] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A28, error: nil)
+[16:55:56.4130] Normal: Firmware Revision String has no Descriptors.
+[16:55:56.4140] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A23, error: nil)
+[16:55:56.4140] Normal: Software Revision String has no Descriptors.
+[16:55:56.4140] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A2A, error: nil)
+[16:55:56.4140] Normal: System ID has no Descriptors.
+[16:55:56.4140] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A50, error: nil)
+[16:55:56.4140] Normal: IEEE 11073-20601 Regulatory Certification Data List has no Descriptors.
+[16:55:56.4150] Normal: PnP ID has no Descriptors.
+[16:55:56.4700] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A19, error: nil)
+[16:55:56.4710] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Battery Level
+[16:55:56.5310] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC1-0451-4000-B000-000000000000, error: nil)
+[16:55:56.5310] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Identify
+[16:55:56.5910] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC2-0451-4000-B000-000000000000, error: nil)
+[16:55:56.5910] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF2, error: nil)
+[16:55:56.5910] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Block
+[16:55:56.5910] Normal: FFF2 has no Descriptors.
+[16:55:56.6510] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF1, error: nil)
+[16:55:56.6520] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ACC, error: nil)
+[16:55:56.6520] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic FFF1
+[16:55:56.6520] Normal: Fitness Machine Feature has no Descriptors.
+[16:55:56.7120] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD9, error: nil)
+[16:55:56.7120] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Control Point
+[16:55:56.7710] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD1, error: nil)
+[16:55:56.7720] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Rower Data
+[16:55:56.8310] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD3, error: nil)
+[16:55:56.8320] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Training Status
+[16:55:56.8910] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ADA, error: nil)
+[16:55:56.8920] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Status
+[16:59:59.2400] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: The connection has timed out unexpectedly.)
+[16:59:59.2400] Normal: Disconnected.
+[17:04:23.0950] Verbose: Connecting...
+[17:04:23.0950] Debug: cbCentralManager.connect()
+[17:04:23.6550] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[17:04:23.6550] Normal: Connected.
+[17:04:23.6550] Verbose: Discovering Services...
+[17:04:23.6550] Debug: peripheral.discoverServices(nil)
+[17:04:24.3120] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[17:04:24.3130] Normal: Discovered Device Information, Battery Service, Texas Instruments Over-the-Air Download (OAD) Service, FFF0, and Fitness Machine Services.
+[17:04:24.3130] Verbose: Discovering Characteristics for Device Information...
+[17:04:24.3130] Debug: peripheral.discoverCharacteristics(nil, for: 180A)
+[17:04:24.3130] Verbose: Discovering Characteristics for Battery Service...
+[17:04:24.3130] Debug: peripheral.discoverCharacteristics(nil, for: 180F)
+[17:04:24.3130] Verbose: Discovering Characteristics for Texas Instruments Over-the-Air Download (OAD) Service...
+[17:04:24.3130] Debug: peripheral.discoverCharacteristics(nil, for: F000FFC0-0451-4000-B000-000000000000)
+[17:04:24.3130] Verbose: Discovering Characteristics for FFF0...
+[17:04:24.3130] Debug: peripheral.discoverCharacteristics(nil, for: FFF0)
+[17:04:24.3130] Verbose: Discovering Characteristics for Fitness Machine...
+[17:04:24.3130] Debug: peripheral.discoverCharacteristics(nil, for: 1826)
+[17:04:24.4040] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180A, error: nil)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic Manufacturer Name String...
+[17:04:24.4050] Debug: peripheral.discoverDescriptors(for: 2A29)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic Model Number String...
+[17:04:24.4050] Debug: peripheral.discoverDescriptors(for: 2A24)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic Serial Number String...
+[17:04:24.4050] Debug: peripheral.discoverDescriptors(for: 2A25)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic Hardware Revision String...
+[17:04:24.4050] Debug: peripheral.discoverDescriptors(for: 2A27)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic Firmware Revision String...
+[17:04:24.4050] Debug: peripheral.discoverDescriptors(for: 2A26)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic Software Revision String...
+[17:04:24.4050] Debug: peripheral.discoverDescriptors(for: 2A28)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic System ID...
+[17:04:24.4050] Debug: peripheral.discoverDescriptors(for: 2A23)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic IEEE 11073-20601 Regulatory Certification Data List...
+[17:04:24.4050] Debug: peripheral.discoverDescriptors(for: 2A2A)
+[17:04:24.4050] Verbose: Discovering Descriptors for Characteristic PnP ID...
+[17:04:24.4060] Debug: peripheral.discoverDescriptors(for: 2A50)
+[17:04:24.4090] Normal: Discovered Manufacturer Name String, Model Number String, Serial Number String, Hardware Revision String, Firmware Revision String, Software Revision String, System ID, IEEE 11073-20601 Regulatory Certification Data List, and PnP ID Characteristics for Service Device Information.
+[17:04:24.4930] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180F, error: nil)
+[17:04:24.4930] Verbose: Discovering Descriptors for Characteristic Battery Level...
+[17:04:24.4930] Debug: peripheral.discoverDescriptors(for: 2A19)
+[17:04:24.4940] Normal: Discovered Battery Level Characteristics for Service Battery Service.
+[17:04:24.6700] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: F000FFC0-0451-4000-B000-000000000000, error: nil)
+[17:04:24.6710] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Identify...
+[17:04:24.6710] Debug: peripheral.discoverDescriptors(for: F000FFC1-0451-4000-B000-000000000000)
+[17:04:24.6710] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Block...
+[17:04:24.6720] Debug: peripheral.discoverDescriptors(for: F000FFC2-0451-4000-B000-000000000000)
+[17:04:24.6720] Normal: Discovered Texas Instruments Image Identify and Texas Instruments Image Block Characteristics for Service Texas Instruments Over-the-Air Download (OAD) Service.
+[17:04:24.7300] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: FFF0, error: nil)
+[17:04:24.7310] Verbose: Discovering Descriptors for Characteristic FFF2...
+[17:04:24.7310] Debug: peripheral.discoverDescriptors(for: FFF2)
+[17:04:24.7310] Verbose: Discovering Descriptors for Characteristic FFF1...
+[17:04:24.7310] Debug: peripheral.discoverDescriptors(for: FFF1)
+[17:04:24.7320] Normal: Discovered FFF2 and FFF1 Characteristics for Service FFF0.
+[17:04:24.7910] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 1826, error: nil)
+[17:04:24.7920] Verbose: Discovering Descriptors for Characteristic Fitness Machine Feature...
+[17:04:24.7920] Debug: peripheral.discoverDescriptors(for: 2ACC)
+[17:04:24.7920] Verbose: Discovering Descriptors for Characteristic Fitness Machine Control Point...
+[17:04:24.7920] Debug: peripheral.discoverDescriptors(for: 2AD9)
+[17:04:24.7920] Verbose: Discovering Descriptors for Characteristic Rower Data...
+[17:04:24.7920] Debug: peripheral.discoverDescriptors(for: 2AD1)
+[17:04:24.7920] Verbose: Discovering Descriptors for Characteristic Training Status...
+[17:04:24.7920] Debug: peripheral.discoverDescriptors(for: 2AD3)
+[17:04:24.7930] Verbose: Discovering Descriptors for Characteristic Fitness Machine Status...
+[17:04:24.7930] Debug: peripheral.discoverDescriptors(for: 2ADA)
+[17:04:24.7930] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A29, error: nil)
+[17:04:24.7930] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A24, error: nil)
+[17:04:24.7940] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A25, error: nil)
+[17:04:24.7940] Normal: Discovered Fitness Machine Feature, Fitness Machine Control Point, Rower Data, Training Status, and Fitness Machine Status Characteristics for Service Fitness Machine.
+[17:04:24.7940] Normal: Manufacturer Name String has no Descriptors.
+[17:04:24.7940] Normal: Model Number String has no Descriptors.
+[17:04:24.7940] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A27, error: nil)
+[17:04:24.7950] Normal: Serial Number String has no Descriptors.
+[17:04:24.7950] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A26, error: nil)
+[17:04:24.7950] Normal: Hardware Revision String has no Descriptors.
+[17:04:24.7950] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A28, error: nil)
+[17:04:24.7960] Normal: Firmware Revision String has no Descriptors.
+[17:04:24.7960] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A23, error: nil)
+[17:04:24.7960] Normal: Software Revision String has no Descriptors.
+[17:04:24.7960] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A2A, error: nil)
+[17:04:24.7970] Normal: System ID has no Descriptors.
+[17:04:24.7970] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A50, error: nil)
+[17:04:24.7970] Normal: IEEE 11073-20601 Regulatory Certification Data List has no Descriptors.
+[17:04:24.7970] Normal: PnP ID has no Descriptors.
+[17:04:24.8510] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A19, error: nil)
+[17:04:24.8520] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Battery Level
+[17:04:24.9110] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC1-0451-4000-B000-000000000000, error: nil)
+[17:04:24.9120] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Identify
+[17:04:24.9730] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC2-0451-4000-B000-000000000000, error: nil)
+[17:04:24.9740] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF2, error: nil)
+[17:04:24.9740] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Block
+[17:04:24.9750] Normal: FFF2 has no Descriptors.
+[17:04:25.0310] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF1, error: nil)
+[17:04:25.0320] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ACC, error: nil)
+[17:04:25.0320] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic FFF1
+[17:04:25.0320] Normal: Fitness Machine Feature has no Descriptors.
+[17:04:25.0910] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD9, error: nil)
+[17:04:25.0920] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Control Point
+[17:04:25.1510] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD1, error: nil)
+[17:04:25.1520] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Rower Data
+[17:04:25.2110] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD3, error: nil)
+[17:04:25.2110] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Training Status
+[17:04:25.2710] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ADA, error: nil)
+[17:04:25.2720] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Status
+[17:05:13.5460] Verbose: Writing '01' to Characteristic 2AD1
+[17:05:13.5470] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD1)
+[17:05:13.5470] Application: Setting Boolean true for Notifying Characteristic Rower Data
+[17:05:13.7830] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD1, error: nil)
+[17:07:13.6090] Verbose: Writing '01' to Characteristic 2AD9)
+[17:07:13.6090] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD9)
+[17:07:13.6100] Application: Setting Boolean 'true' for Indicating Characteristic Fitness Machine Control Point
+[17:07:13.7840] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD9, error: nil)
+[17:07:21.7660] Verbose: Writing '01' to Characteristic 2ADA
+[17:07:21.7660] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2ADA)
+[17:07:21.7670] Application: Setting Boolean true for Notifying Characteristic Fitness Machine Status
+[17:07:21.8840] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2ADA, error: nil)
+[17:07:50.0990] Verbose: Writing '01' to Characteristic 2AD3
+[17:07:50.1000] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD3)
+[17:07:50.1000] Application: Setting Boolean true for Notifying Characteristic Training Status
+[17:07:50.2840] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD3, error: nil)
+[17:07:50.7110] Verbose: Reading Characteristic Training Status...
+[17:07:50.7110] Debug: peripheral.readValue(forCharacteristic: 2AD3)
+[17:07:50.8850] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD3, error: nil)
+[17:07:50.8850] Normal: Updated Value of Characteristic 2AD3 to 00.
+[17:07:50.8850] Application: "00" value received.
+[17:07:51.7490] Verbose: Reading Characteristic Training Status...
+[17:07:51.7490] Debug: peripheral.readValue(forCharacteristic: 2AD3)
+[17:07:51.8850] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD3, error: nil)
+[17:07:51.8850] Normal: Updated Value of Characteristic 2AD3 to 00.
+[17:07:51.8850] Application: "00" value received.
+[17:07:52.5120] Verbose: Writing '00' to Characteristic 2AD3
+[17:07:52.5120] Debug: peripheral.setNotifyValue(00, forCharacteristic: 2AD3)
+[17:07:52.5120] Application: Setting Boolean false for Notifying Characteristic Training Status
+[17:07:52.7840] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD3, error: nil)
+[17:07:52.9640] Verbose: Writing '01' to Characteristic 2AD3
+[17:07:52.9640] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD3)
+[17:07:52.9640] Application: Setting Boolean true for Notifying Characteristic Training Status
+[17:07:53.1840] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD3, error: nil)
+[17:08:06.3550] Verbose: Reading Characteristic Fitness Machine Feature...
+[17:08:06.3550] Debug: peripheral.readValue(forCharacteristic: 2ACC)
+[17:08:06.4850] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2ACC, error: nil)
+[17:08:06.4850] Normal: Updated Value of Characteristic 2ACC to 0612 0000 0000 0000.
+[17:08:06.4850] Application: "0612 0000 0000 0000" value received.
+[17:08:07.1220] Verbose: Reading Characteristic Fitness Machine Feature...
+[17:08:07.1220] Debug: peripheral.readValue(forCharacteristic: 2ACC)
+[17:08:07.2850] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2ACC, error: nil)
+[17:08:07.2860] Normal: Updated Value of Characteristic 2ACC to 0612 0000 0000 0000.
+[17:08:07.2860] Application: "0612 0000 0000 0000" value received.
+[17:08:07.8050] Verbose: Reading Characteristic Fitness Machine Feature...
+[17:08:07.8050] Debug: peripheral.readValue(forCharacteristic: 2ACC)
+[17:08:07.9850] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2ACC, error: nil)
+[17:08:07.9850] Normal: Updated Value of Characteristic 2ACC to 0612 0000 0000 0000.
+[17:08:07.9850] Application: "0612 0000 0000 0000" value received.
+[17:08:08.2550] Verbose: Reading Characteristic Fitness Machine Feature...
+[17:08:08.2550] Debug: peripheral.readValue(forCharacteristic: 2ACC)
+[17:08:08.3850] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2ACC, error: nil)
+[17:08:08.3860] Normal: Updated Value of Characteristic 2ACC to 0612 0000 0000 0000.
+[17:08:08.3860] Application: "0612 0000 0000 0000" value received.
+[17:08:27.3630] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: The connection has timed out unexpectedly.)
+[17:08:27.3630] Normal: Disconnected.
+[17:08:31.2750] Verbose: Connecting...
+[17:08:31.2750] Debug: cbCentralManager.connect()
+[17:08:31.5260] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[17:08:31.5270] Normal: Connected.
+[17:08:31.5270] Verbose: Discovering Services...
+[17:08:31.5270] Debug: peripheral.discoverServices(nil)
+[17:08:32.0020] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[17:08:32.0020] Normal: Discovered Device Information, Battery Service, Texas Instruments Over-the-Air Download (OAD) Service, FFF0, and Fitness Machine Services.
+[17:08:32.0020] Verbose: Discovering Characteristics for Device Information...
+[17:08:32.0030] Debug: peripheral.discoverCharacteristics(nil, for: 180A)
+[17:08:32.0030] Verbose: Discovering Characteristics for Battery Service...
+[17:08:32.0030] Debug: peripheral.discoverCharacteristics(nil, for: 180F)
+[17:08:32.0030] Verbose: Discovering Characteristics for Texas Instruments Over-the-Air Download (OAD) Service...
+[17:08:32.0030] Debug: peripheral.discoverCharacteristics(nil, for: F000FFC0-0451-4000-B000-000000000000)
+[17:08:32.0030] Verbose: Discovering Characteristics for FFF0...
+[17:08:32.0030] Debug: peripheral.discoverCharacteristics(nil, for: FFF0)
+[17:08:32.0030] Verbose: Discovering Characteristics for Fitness Machine...
+[17:08:32.0030] Debug: peripheral.discoverCharacteristics(nil, for: 1826)
+[17:08:32.0620] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180A, error: nil)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic Manufacturer Name String...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A29)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic Model Number String...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A24)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic Serial Number String...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A25)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic Hardware Revision String...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A27)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic Firmware Revision String...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A26)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic Software Revision String...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A28)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic System ID...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A23)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic IEEE 11073-20601 Regulatory Certification Data List...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A2A)
+[17:08:32.0620] Verbose: Discovering Descriptors for Characteristic PnP ID...
+[17:08:32.0620] Debug: peripheral.discoverDescriptors(for: 2A50)
+[17:08:32.0640] Normal: Discovered Manufacturer Name String, Model Number String, Serial Number String, Hardware Revision String, Firmware Revision String, Software Revision String, System ID, IEEE 11073-20601 Regulatory Certification Data List, and PnP ID Characteristics for Service Device Information.
+[17:08:32.1210] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180F, error: nil)
+[17:08:32.1220] Verbose: Discovering Descriptors for Characteristic Battery Level...
+[17:08:32.1220] Debug: peripheral.discoverDescriptors(for: 2A19)
+[17:08:32.1220] Normal: Discovered Battery Level Characteristics for Service Battery Service.
+[17:08:32.2420] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: F000FFC0-0451-4000-B000-000000000000, error: nil)
+[17:08:32.2420] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Identify...
+[17:08:32.2420] Debug: peripheral.discoverDescriptors(for: F000FFC1-0451-4000-B000-000000000000)
+[17:08:32.2420] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Block...
+[17:08:32.2420] Debug: peripheral.discoverDescriptors(for: F000FFC2-0451-4000-B000-000000000000)
+[17:08:32.2430] Normal: Discovered Texas Instruments Image Identify and Texas Instruments Image Block Characteristics for Service Texas Instruments Over-the-Air Download (OAD) Service.
+[17:08:32.3020] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: FFF0, error: nil)
+[17:08:32.3020] Verbose: Discovering Descriptors for Characteristic FFF2...
+[17:08:32.3020] Debug: peripheral.discoverDescriptors(for: FFF2)
+[17:08:32.3030] Verbose: Discovering Descriptors for Characteristic FFF1...
+[17:08:32.3030] Debug: peripheral.discoverDescriptors(for: FFF1)
+[17:08:32.3040] Normal: Discovered FFF2 and FFF1 Characteristics for Service FFF0.
+[17:08:32.3610] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 1826, error: nil)
+[17:08:32.3620] Verbose: Discovering Descriptors for Characteristic Fitness Machine Feature...
+[17:08:32.3620] Debug: peripheral.discoverDescriptors(for: 2ACC)
+[17:08:32.3620] Verbose: Discovering Descriptors for Characteristic Fitness Machine Control Point...
+[17:08:32.3620] Debug: peripheral.discoverDescriptors(for: 2AD9)
+[17:08:32.3620] Verbose: Discovering Descriptors for Characteristic Rower Data...
+[17:08:32.3620] Debug: peripheral.discoverDescriptors(for: 2AD1)
+[17:08:32.3620] Verbose: Discovering Descriptors for Characteristic Training Status...
+[17:08:32.3620] Debug: peripheral.discoverDescriptors(for: 2AD3)
+[17:08:32.3620] Verbose: Discovering Descriptors for Characteristic Fitness Machine Status...
+[17:08:32.3620] Debug: peripheral.discoverDescriptors(for: 2ADA)
+[17:08:32.3620] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A29, error: nil)
+[17:08:32.3630] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A24, error: nil)
+[17:08:32.3630] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A25, error: nil)
+[17:08:32.3630] Normal: Discovered Fitness Machine Feature, Fitness Machine Control Point, Rower Data, Training Status, and Fitness Machine Status Characteristics for Service Fitness Machine.
+[17:08:32.3630] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A27, error: nil)
+[17:08:32.3630] Normal: Manufacturer Name String has no Descriptors.
+[17:08:32.3630] Normal: Model Number String has no Descriptors.
+[17:08:32.3630] Normal: Serial Number String has no Descriptors.
+[17:08:32.3630] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A26, error: nil)
+[17:08:32.3630] Normal: Hardware Revision String has no Descriptors.
+[17:08:32.3640] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A28, error: nil)
+[17:08:32.3640] Normal: Firmware Revision String has no Descriptors.
+[17:08:32.3640] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A23, error: nil)
+[17:08:32.3640] Normal: Software Revision String has no Descriptors.
+[17:08:32.3640] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A2A, error: nil)
+[17:08:32.3640] Normal: System ID has no Descriptors.
+[17:08:32.3640] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A50, error: nil)
+[17:08:32.3640] Normal: IEEE 11073-20601 Regulatory Certification Data List has no Descriptors.
+[17:08:32.3650] Normal: PnP ID has no Descriptors.
+[17:08:32.4210] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A19, error: nil)
+[17:08:32.4220] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Battery Level
+[17:08:32.4820] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC1-0451-4000-B000-000000000000, error: nil)
+[17:08:32.4830] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Identify
+[17:08:32.5410] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC2-0451-4000-B000-000000000000, error: nil)
+[17:08:32.5420] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF2, error: nil)
+[17:08:32.5420] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Block
+[17:08:32.5430] Normal: FFF2 has no Descriptors.
+[17:08:32.6020] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF1, error: nil)
+[17:08:32.6030] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ACC, error: nil)
+[17:08:32.6030] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic FFF1
+[17:08:32.6040] Normal: Fitness Machine Feature has no Descriptors.
+[17:08:32.6610] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD9, error: nil)
+[17:08:32.6620] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Control Point
+[17:08:32.7220] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD1, error: nil)
+[17:08:32.7220] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Rower Data
+[17:08:32.7820] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD3, error: nil)
+[17:08:32.7830] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Training Status
+[17:08:32.8420] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ADA, error: nil)
+[17:08:32.8430] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Status
+[17:08:44.7700] Verbose: Writing '01' to Characteristic 2AD9)
+[17:08:44.7700] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD9)
+[17:08:44.7700] Application: Setting Boolean 'true' for Indicating Characteristic Fitness Machine Control Point
+[17:08:44.9210] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD9, error: nil)
+[17:09:35.8850] Verbose: Writing '01' to Characteristic 2AD1
+[17:09:35.8850] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD1)
+[17:09:35.8850] Application: Setting Boolean true for Notifying Characteristic Rower Data
+[17:09:36.0210] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD1, error: nil)
+[17:09:45.0310] Verbose: Writing '01' to Characteristic 2ADA
+[17:09:45.0310] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2ADA)
+[17:09:45.0310] Application: Setting Boolean true for Notifying Characteristic Fitness Machine Status
+[17:09:45.2220] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2ADA, error: nil)
+[17:09:50.3020] Verbose: Writing '01' to Characteristic 2AD3
+[17:09:50.3020] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD3)
+[17:09:50.3020] Application: Setting Boolean true for Notifying Characteristic Training Status
+[17:09:50.4210] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD3, error: nil)
+[17:09:57.6700] Verbose: Reading Characteristic Fitness Machine Feature...
+[17:09:57.6700] Debug: peripheral.readValue(forCharacteristic: 2ACC)
+[17:09:57.8230] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2ACC, error: nil)
+[17:09:57.8230] Normal: Updated Value of Characteristic 2ACC to 0612 0000 0000 0000.
+[17:09:57.8230] Application: "0612 0000 0000 0000" value received.
+[17:09:58.5050] Verbose: Reading Characteristic Fitness Machine Feature...
+[17:09:58.5050] Debug: peripheral.readValue(forCharacteristic: 2ACC)
+[17:09:58.6230] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2ACC, error: nil)
+[17:09:58.6230] Normal: Updated Value of Characteristic 2ACC to 0612 0000 0000 0000.
+[17:09:58.6240] Application: "0612 0000 0000 0000" value received.
+[17:12:35.8400] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: The connection has timed out unexpectedly.)
+[17:12:35.8400] Normal: Disconnected.
+[17:13:57.4060] Verbose: Connecting...
+[17:13:57.4060] Debug: cbCentralManager.connect()
+[17:14:07.7780] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[17:14:07.7780] Normal: Connected.
+[17:14:07.7780] Verbose: Discovering Services...
+[17:14:07.7780] Debug: peripheral.discoverServices(nil)
+[17:14:08.2540] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[17:14:08.2540] Normal: Discovered Device Information, Battery Service, Texas Instruments Over-the-Air Download (OAD) Service, FFF0, and Fitness Machine Services.
+[17:14:08.2540] Verbose: Discovering Characteristics for Device Information...
+[17:14:08.2540] Debug: peripheral.discoverCharacteristics(nil, for: 180A)
+[17:14:08.2540] Verbose: Discovering Characteristics for Battery Service...
+[17:14:08.2540] Debug: peripheral.discoverCharacteristics(nil, for: 180F)
+[17:14:08.2540] Verbose: Discovering Characteristics for Texas Instruments Over-the-Air Download (OAD) Service...
+[17:14:08.2540] Debug: peripheral.discoverCharacteristics(nil, for: F000FFC0-0451-4000-B000-000000000000)
+[17:14:08.2540] Verbose: Discovering Characteristics for FFF0...
+[17:14:08.2540] Debug: peripheral.discoverCharacteristics(nil, for: FFF0)
+[17:14:08.2540] Verbose: Discovering Characteristics for Fitness Machine...
+[17:14:08.2540] Debug: peripheral.discoverCharacteristics(nil, for: 1826)
+[17:14:08.3150] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180A, error: nil)
+[17:14:08.3150] Verbose: Discovering Descriptors for Characteristic Manufacturer Name String...
+[17:14:08.3150] Debug: peripheral.discoverDescriptors(for: 2A29)
+[17:14:08.3160] Verbose: Discovering Descriptors for Characteristic Model Number String...
+[17:14:08.3160] Debug: peripheral.discoverDescriptors(for: 2A24)
+[17:14:08.3160] Verbose: Discovering Descriptors for Characteristic Serial Number String...
+[17:14:08.3160] Debug: peripheral.discoverDescriptors(for: 2A25)
+[17:14:08.3160] Verbose: Discovering Descriptors for Characteristic Hardware Revision String...
+[17:14:08.3160] Debug: peripheral.discoverDescriptors(for: 2A27)
+[17:14:08.3160] Verbose: Discovering Descriptors for Characteristic Firmware Revision String...
+[17:14:08.3160] Debug: peripheral.discoverDescriptors(for: 2A26)
+[17:14:08.3160] Verbose: Discovering Descriptors for Characteristic Software Revision String...
+[17:14:08.3160] Debug: peripheral.discoverDescriptors(for: 2A28)
+[17:14:08.3160] Verbose: Discovering Descriptors for Characteristic System ID...
+[17:14:08.3160] Debug: peripheral.discoverDescriptors(for: 2A23)
+[17:14:08.3160] Verbose: Discovering Descriptors for Characteristic IEEE 11073-20601 Regulatory Certification Data List...
+[17:14:08.3160] Debug: peripheral.discoverDescriptors(for: 2A2A)
+[17:14:08.3160] Verbose: Discovering Descriptors for Characteristic PnP ID...
+[17:14:08.3160] Debug: peripheral.discoverDescriptors(for: 2A50)
+[17:14:08.3190] Normal: Discovered Manufacturer Name String, Model Number String, Serial Number String, Hardware Revision String, Firmware Revision String, Software Revision String, System ID, IEEE 11073-20601 Regulatory Certification Data List, and PnP ID Characteristics for Service Device Information.
+[17:14:08.3740] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180F, error: nil)
+[17:14:08.3740] Verbose: Discovering Descriptors for Characteristic Battery Level...
+[17:14:08.3740] Debug: peripheral.discoverDescriptors(for: 2A19)
+[17:14:08.3740] Normal: Discovered Battery Level Characteristics for Service Battery Service.
+[17:14:08.4940] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: F000FFC0-0451-4000-B000-000000000000, error: nil)
+[17:14:08.4950] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Identify...
+[17:14:08.4950] Debug: peripheral.discoverDescriptors(for: F000FFC1-0451-4000-B000-000000000000)
+[17:14:08.4960] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Block...
+[17:14:08.4960] Debug: peripheral.discoverDescriptors(for: F000FFC2-0451-4000-B000-000000000000)
+[17:14:08.4970] Normal: Discovered Texas Instruments Image Identify and Texas Instruments Image Block Characteristics for Service Texas Instruments Over-the-Air Download (OAD) Service.
+[17:14:08.5540] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: FFF0, error: nil)
+[17:14:08.5540] Verbose: Discovering Descriptors for Characteristic FFF2...
+[17:14:08.5540] Debug: peripheral.discoverDescriptors(for: FFF2)
+[17:14:08.5550] Verbose: Discovering Descriptors for Characteristic FFF1...
+[17:14:08.5550] Debug: peripheral.discoverDescriptors(for: FFF1)
+[17:14:08.5560] Normal: Discovered FFF2 and FFF1 Characteristics for Service FFF0.
+[17:14:08.6140] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 1826, error: nil)
+[17:14:08.6140] Verbose: Discovering Descriptors for Characteristic Fitness Machine Feature...
+[17:14:08.6140] Debug: peripheral.discoverDescriptors(for: 2ACC)
+[17:14:08.6140] Verbose: Discovering Descriptors for Characteristic Fitness Machine Control Point...
+[17:14:08.6140] Debug: peripheral.discoverDescriptors(for: 2AD9)
+[17:14:08.6150] Verbose: Discovering Descriptors for Characteristic Rower Data...
+[17:14:08.6150] Debug: peripheral.discoverDescriptors(for: 2AD1)
+[17:14:08.6150] Verbose: Discovering Descriptors for Characteristic Training Status...
+[17:14:08.6150] Debug: peripheral.discoverDescriptors(for: 2AD3)
+[17:14:08.6150] Verbose: Discovering Descriptors for Characteristic Fitness Machine Status...
+[17:14:08.6150] Debug: peripheral.discoverDescriptors(for: 2ADA)
+[17:14:08.6150] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A29, error: nil)
+[17:14:08.6160] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A24, error: nil)
+[17:14:08.6170] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A25, error: nil)
+[17:14:08.6170] Normal: Discovered Fitness Machine Feature, Fitness Machine Control Point, Rower Data, Training Status, and Fitness Machine Status Characteristics for Service Fitness Machine.
+[17:14:08.6170] Normal: Manufacturer Name String has no Descriptors.
+[17:14:08.6170] Normal: Model Number String has no Descriptors.
+[17:14:08.6170] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A27, error: nil)
+[17:14:08.6170] Normal: Serial Number String has no Descriptors.
+[17:14:08.6170] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A26, error: nil)
+[17:14:08.6170] Normal: Hardware Revision String has no Descriptors.
+[17:14:08.6180] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A28, error: nil)
+[17:14:08.6180] Normal: Firmware Revision String has no Descriptors.
+[17:14:08.6180] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A23, error: nil)
+[17:14:08.6190] Normal: Software Revision String has no Descriptors.
+[17:14:08.6190] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A2A, error: nil)
+[17:14:08.6190] Normal: System ID has no Descriptors.
+[17:14:08.6190] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A50, error: nil)
+[17:14:08.6200] Normal: IEEE 11073-20601 Regulatory Certification Data List has no Descriptors.
+[17:14:08.6200] Normal: PnP ID has no Descriptors.
+[17:14:08.6740] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A19, error: nil)
+[17:14:08.6750] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Battery Level
+[17:14:08.7330] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC1-0451-4000-B000-000000000000, error: nil)
+[17:14:08.7340] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Identify
+[17:14:08.7930] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC2-0451-4000-B000-000000000000, error: nil)
+[17:14:08.7940] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF2, error: nil)
+[17:14:08.7950] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Block
+[17:14:08.7950] Normal: FFF2 has no Descriptors.
+[17:14:08.8540] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF1, error: nil)
+[17:14:08.8550] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ACC, error: nil)
+[17:14:08.8560] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic FFF1
+[17:14:08.8560] Normal: Fitness Machine Feature has no Descriptors.
+[17:14:08.9150] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD9, error: nil)
+[17:14:08.9160] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Control Point
+[17:14:08.9740] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD1, error: nil)
+[17:14:08.9750] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Rower Data
+[17:14:09.0340] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD3, error: nil)
+[17:14:09.0350] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Training Status
+[17:14:09.0940] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ADA, error: nil)
+[17:14:09.0940] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Status
+[17:14:29.2400] Verbose: Writing '01' to Characteristic 2ADA
+[17:14:29.2400] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2ADA)
+[17:14:29.2400] Application: Setting Boolean true for Notifying Characteristic Fitness Machine Status
+[17:14:29.4040] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2ADA, error: nil)
+[17:14:32.3860] Verbose: Writing '01' to Characteristic 2AD9)
+[17:14:32.3870] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD9)
+[17:14:32.3870] Application: Setting Boolean 'true' for Indicating Characteristic Fitness Machine Control Point
+[17:14:32.5050] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD9, error: nil)
+[17:14:34.6830] Verbose: Writing '01' to Characteristic 2AD3
+[17:14:34.6830] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD3)
+[17:14:34.6830] Application: Setting Boolean true for Notifying Characteristic Training Status
+[17:14:34.8050] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD3, error: nil)
+[17:14:36.7750] Verbose: Writing '01' to Characteristic 2AD1
+[17:14:36.7750] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD1)
+[17:14:36.7750] Application: Setting Boolean true for Notifying Characteristic Rower Data
+[17:14:36.9050] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD1, error: nil)
+[17:14:38.6350] Verbose: Reading Characteristic Fitness Machine Feature...
+[17:14:38.6350] Debug: peripheral.readValue(forCharacteristic: 2ACC)
+[17:14:38.8060] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2ACC, error: nil)
+[17:14:38.8060] Normal: Updated Value of Characteristic 2ACC to 0612 0000 0000 0000.
+[17:14:38.8060] Application: "0612 0000 0000 0000" value received.
+[17:18:14.2970] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: The connection has timed out unexpectedly.)
+[17:18:14.2970] Normal: Disconnected.
+[17:20:38.1420] Verbose: Connecting...
+[17:20:38.1420] Debug: cbCentralManager.connect()
+[17:20:38.3900] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[17:20:38.3900] Normal: Connected.
+[17:20:38.3900] Verbose: Discovering Services...
+[17:20:38.3900] Debug: peripheral.discoverServices(nil)
+[17:20:38.8650] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[17:20:38.8660] Normal: Discovered Device Information, Battery Service, Texas Instruments Over-the-Air Download (OAD) Service, FFF0, and Fitness Machine Services.
+[17:20:38.8660] Verbose: Discovering Characteristics for Device Information...
+[17:20:38.8660] Debug: peripheral.discoverCharacteristics(nil, for: 180A)
+[17:20:38.8660] Verbose: Discovering Characteristics for Battery Service...
+[17:20:38.8660] Debug: peripheral.discoverCharacteristics(nil, for: 180F)
+[17:20:38.8660] Verbose: Discovering Characteristics for Texas Instruments Over-the-Air Download (OAD) Service...
+[17:20:38.8670] Debug: peripheral.discoverCharacteristics(nil, for: F000FFC0-0451-4000-B000-000000000000)
+[17:20:38.8670] Verbose: Discovering Characteristics for FFF0...
+[17:20:38.8670] Debug: peripheral.discoverCharacteristics(nil, for: FFF0)
+[17:20:38.8670] Verbose: Discovering Characteristics for Fitness Machine...
+[17:20:38.8670] Debug: peripheral.discoverCharacteristics(nil, for: 1826)
+[17:20:38.9240] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180A, error: nil)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic Manufacturer Name String...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A29)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic Model Number String...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A24)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic Serial Number String...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A25)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic Hardware Revision String...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A27)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic Firmware Revision String...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A26)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic Software Revision String...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A28)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic System ID...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A23)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic IEEE 11073-20601 Regulatory Certification Data List...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A2A)
+[17:20:38.9240] Verbose: Discovering Descriptors for Characteristic PnP ID...
+[17:20:38.9240] Debug: peripheral.discoverDescriptors(for: 2A50)
+[17:20:38.9260] Normal: Discovered Manufacturer Name String, Model Number String, Serial Number String, Hardware Revision String, Firmware Revision String, Software Revision String, System ID, IEEE 11073-20601 Regulatory Certification Data List, and PnP ID Characteristics for Service Device Information.
+[17:20:38.9830] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 180F, error: nil)
+[17:20:38.9830] Verbose: Discovering Descriptors for Characteristic Battery Level...
+[17:20:38.9830] Debug: peripheral.discoverDescriptors(for: 2A19)
+[17:20:38.9850] Normal: Discovered Battery Level Characteristics for Service Battery Service.
+[17:20:39.1020] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: F000FFC0-0451-4000-B000-000000000000, error: nil)
+[17:20:39.1030] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Identify...
+[17:20:39.1030] Debug: peripheral.discoverDescriptors(for: F000FFC1-0451-4000-B000-000000000000)
+[17:20:39.1040] Verbose: Discovering Descriptors for Characteristic Texas Instruments Image Block...
+[17:20:39.1040] Debug: peripheral.discoverDescriptors(for: F000FFC2-0451-4000-B000-000000000000)
+[17:20:39.1040] Normal: Discovered Texas Instruments Image Identify and Texas Instruments Image Block Characteristics for Service Texas Instruments Over-the-Air Download (OAD) Service.
+[17:20:39.1620] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: FFF0, error: nil)
+[17:20:39.1620] Verbose: Discovering Descriptors for Characteristic FFF2...
+[17:20:39.1620] Debug: peripheral.discoverDescriptors(for: FFF2)
+[17:20:39.1630] Verbose: Discovering Descriptors for Characteristic FFF1...
+[17:20:39.1630] Debug: peripheral.discoverDescriptors(for: FFF1)
+[17:20:39.1630] Normal: Discovered FFF2 and FFF1 Characteristics for Service FFF0.
+[17:20:39.2230] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 1826, error: nil)
+[17:20:39.2230] Verbose: Discovering Descriptors for Characteristic Fitness Machine Feature...
+[17:20:39.2230] Debug: peripheral.discoverDescriptors(for: 2ACC)
+[17:20:39.2230] Verbose: Discovering Descriptors for Characteristic Fitness Machine Control Point...
+[17:20:39.2230] Debug: peripheral.discoverDescriptors(for: 2AD9)
+[17:20:39.2230] Verbose: Discovering Descriptors for Characteristic Rower Data...
+[17:20:39.2230] Debug: peripheral.discoverDescriptors(for: 2AD1)
+[17:20:39.2230] Verbose: Discovering Descriptors for Characteristic Training Status...
+[17:20:39.2230] Debug: peripheral.discoverDescriptors(for: 2AD3)
+[17:20:39.2240] Verbose: Discovering Descriptors for Characteristic Fitness Machine Status...
+[17:20:39.2240] Debug: peripheral.discoverDescriptors(for: 2ADA)
+[17:20:39.2240] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A29, error: nil)
+[17:20:39.2240] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A24, error: nil)
+[17:20:39.2240] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A25, error: nil)
+[17:20:39.2250] Normal: Discovered Fitness Machine Feature, Fitness Machine Control Point, Rower Data, Training Status, and Fitness Machine Status Characteristics for Service Fitness Machine.
+[17:20:39.2250] Normal: Manufacturer Name String has no Descriptors.
+[17:20:39.2250] Normal: Model Number String has no Descriptors.
+[17:20:39.2250] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A27, error: nil)
+[17:20:39.2250] Normal: Serial Number String has no Descriptors.
+[17:20:39.2250] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A26, error: nil)
+[17:20:39.2250] Normal: Hardware Revision String has no Descriptors.
+[17:20:39.2250] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A28, error: nil)
+[17:20:39.2250] Normal: Firmware Revision String has no Descriptors.
+[17:20:39.2250] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A23, error: nil)
+[17:20:39.2260] Normal: Software Revision String has no Descriptors.
+[17:20:39.2260] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A2A, error: nil)
+[17:20:39.2260] Normal: System ID has no Descriptors.
+[17:20:39.2260] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A50, error: nil)
+[17:20:39.2260] Normal: IEEE 11073-20601 Regulatory Certification Data List has no Descriptors.
+[17:20:39.2260] Normal: PnP ID has no Descriptors.
+[17:20:39.2820] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2A19, error: nil)
+[17:20:39.2830] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Battery Level
+[17:20:39.3420] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC1-0451-4000-B000-000000000000, error: nil)
+[17:20:39.3430] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Identify
+[17:20:39.4030] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: F000FFC2-0451-4000-B000-000000000000, error: nil)
+[17:20:39.4040] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF2, error: nil)
+[17:20:39.4040] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Texas Instruments Image Block
+[17:20:39.4060] Normal: FFF2 has no Descriptors.
+[17:20:39.4630] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: FFF1, error: nil)
+[17:20:39.4650] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ACC, error: nil)
+[17:20:39.4650] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic FFF1
+[17:20:39.4650] Normal: Fitness Machine Feature has no Descriptors.
+[17:20:39.5230] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD9, error: nil)
+[17:20:39.5240] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Control Point
+[17:20:39.5830] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD1, error: nil)
+[17:20:39.5840] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Rower Data
+[17:20:39.6420] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2AD3, error: nil)
+[17:20:39.6430] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Training Status
+[17:20:39.7030] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: 2ADA, error: nil)
+[17:20:39.7040] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic Fitness Machine Status
+[17:20:58.4530] Verbose: Writing '01' to Characteristic 2AD9)
+[17:20:58.4530] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD9)
+[17:20:58.4530] Application: Setting Boolean 'true' for Indicating Characteristic Fitness Machine Control Point
+[17:20:58.6570] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD9, error: nil)
+[17:20:59.5640] Verbose: Writing '01' to Characteristic 2ADA
+[17:20:59.5640] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2ADA)
+[17:20:59.5640] Application: Setting Boolean true for Notifying Characteristic Fitness Machine Status
+[17:20:59.7580] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2ADA, error: nil)
+[17:21:03.4230] Verbose: Writing '01' to Characteristic 2AD3
+[17:21:03.4230] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD3)
+[17:21:03.4230] Application: Setting Boolean true for Notifying Characteristic Training Status
+[17:21:03.6580] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD3, error: nil)
+[17:21:04.7020] Verbose: Writing '01' to Characteristic 2AD1
+[17:21:04.7020] Debug: peripheral.setNotifyValue(01, forCharacteristic: 2AD1)
+[17:21:04.7020] Application: Setting Boolean true for Notifying Characteristic Rower Data
+[17:21:04.8570] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: 2AD1, error: nil)
+[17:21:09.2620] Verbose: Reading Characteristic Fitness Machine Feature...
+[17:21:09.2630] Debug: peripheral.readValue(forCharacteristic: 2ACC)
+[17:21:09.4590] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2ACC, error: nil)
+[17:21:09.4590] Normal: Updated Value of Characteristic 2ACC to 0612 0000 0000 0000.
+[17:21:09.4590] Application: "0612 0000 0000 0000" value received.
+[17:21:31.0170] Verbose: Writing '00' to Characteristic 2AD9
+[17:21:31.0170] Debug: peripheral.writeValue(00, forCharacteristic: 2AD9)
+[17:21:31.0180] Application: Writing value '00' to Fitness Machine Control Point Characteristic
+[17:21:31.1600] Debug: [Callback] peripheral(peripheral, didWriteValueForCharacteristic: 2AD9, error: nil)
+[17:21:31.1600] Normal: Wrote 00 to 2AD9 Characteristic
+[17:21:31.1600] Application: Wrote '00' to Fitness Machine Control Point Characteristic
+[17:21:31.1600] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD9, error: nil)
+[17:21:31.1600] Normal: Updated Value of Characteristic 2AD9 to 8000 01.
+[17:21:31.1600] Application: "8000 01" value received.
+[17:23:38.0910] Verbose: Writing '07' to Characteristic 2AD9
+[17:23:38.0910] Debug: peripheral.writeValue(07, forCharacteristic: 2AD9)
+[17:23:38.0910] Application: Writing value '07' to Fitness Machine Control Point Characteristic
+[17:23:38.2610] Debug: [Callback] peripheral(peripheral, didWriteValueForCharacteristic: 2AD9, error: nil)
+[17:23:38.2610] Normal: Wrote 07 to 2AD9 Characteristic
+[17:23:38.2620] Application: Wrote '07' to Fitness Machine Control Point Characteristic
+[17:23:38.2620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD9, error: nil)
+[17:23:38.2620] Normal: Updated Value of Characteristic 2AD9 to 8007 01.
+[17:23:38.2620] Application: "8007 01" value received.
+[17:23:38.4610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD3, error: nil)
+[17:23:38.4620] Normal: Updated Value of Characteristic 2AD3 to 01.
+[17:23:38.4620] Application: "01" value received.
+[17:23:42.2610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD3, error: nil)
+[17:23:42.2620] Normal: Updated Value of Characteristic 2AD3 to 01.
+[17:23:42.2620] Application: "01" value received.
+[17:23:43.2610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:43.2610] Normal: Updated Value of Characteristic 2AD1 to 2C0B 1C01 0006 0000 5C01 1900 0500 FFFF FF00 0000.
+[17:23:43.2610] Application: "2C0B 1C01 0006 0000 5C01 1900 0500 FFFF FF00 0000" value received.
+[17:23:44.2610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:44.2620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 1C01 0006 0000 5C01 1900 0500 FFFF FF00 0100.
+[17:23:44.2620] Application: "2C0B 1C01 0006 0000 5C01 1900 0500 FFFF FF00 0100" value received.
+[17:23:45.2610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:45.2620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 1C01 0006 0000 5C01 1900 0500 FFFF FF00 0200.
+[17:23:45.2620] Application: "2C0B 1C01 0006 0000 5C01 1900 0500 FFFF FF00 0200" value received.
+[17:23:46.3610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:46.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 2402 000C 0000 0601 2200 0A00 FFFF FF00 0300.
+[17:23:46.3620] Application: "2C0B 2402 000C 0000 0601 2200 0A00 FFFF FF00 0300" value received.
+[17:23:47.3610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:47.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 2402 000C 0000 0601 2200 0A00 FFFF FF00 0400.
+[17:23:47.3620] Application: "2C0B 2402 000C 0000 0601 2200 0A00 FFFF FF00 0400" value received.
+[17:23:48.3610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:48.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 2E03 0012 0000 D200 2A00 0F00 FFFF FF00 0500.
+[17:23:48.3620] Application: "2C0B 2E03 0012 0000 D200 2A00 0F00 FFFF FF00 0500" value received.
+[17:23:49.3620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:49.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 2E03 0012 0000 D200 2A00 0F00 FFFF FF00 0600.
+[17:23:49.3630] Application: "2C0B 2E03 0012 0000 D200 2A00 0F00 FFFF FF00 0600" value received.
+[17:23:50.3610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:50.3610] Normal: Updated Value of Characteristic 2AD1 to 2C0B 2E03 0012 0000 D200 2A00 0F00 FFFF FF00 0700.
+[17:23:50.3610] Application: "2C0B 2E03 0012 0000 D200 2A00 0F00 FFFF FF00 0700" value received.
+[17:23:51.3620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:51.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 3804 0018 0000 AD00 3300 1400 FFFF FF00 0800.
+[17:23:51.3620] Application: "2C0B 3804 0018 0000 AD00 3300 1400 FFFF FF00 0800" value received.
+[17:23:52.3620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:52.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 3804 0018 0000 AD00 3300 1400 FFFF FF00 0900.
+[17:23:52.3620] Application: "2C0B 3804 0018 0000 AD00 3300 1400 FFFF FF00 0900" value received.
+[17:23:53.3620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:53.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 1C04 0018 0000 5C01 1900 1400 FFFF FF00 0A00.
+[17:23:53.3620] Application: "2C0B 1C04 0018 0000 5C01 1900 1400 FFFF FF00 0A00" value received.
+[17:23:54.3610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:54.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 1C04 0018 0000 5C01 1900 1400 FFFF FF00 0B00.
+[17:23:54.3620] Application: "2C0B 1C04 0018 0000 5C01 1900 1400 FFFF FF00 0B00" value received.
+[17:23:55.3610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:55.3620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 1C04 0018 0000 5C01 1900 1400 FFFF FF00 0C00.
+[17:23:55.3620] Application: "2C0B 1C04 0018 0000 5C01 1900 1400 FFFF FF00 0C00" value received.
+[17:23:56.4610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:56.4620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0E04 0018 0000 B902 0C00 1400 FFFF FF00 0D00.
+[17:23:56.4620] Application: "2C0B 0E04 0018 0000 B902 0C00 1400 FFFF FF00 0D00" value received.
+[17:23:57.4610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:57.4620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0E04 0018 0000 B902 0C00 1400 FFFF FF00 0E00.
+[17:23:57.4620] Application: "2C0B 0E04 0018 0000 B902 0C00 1400 FFFF FF00 0E00" value received.
+[17:23:58.4610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:58.4610] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 0F00.
+[17:23:58.4610] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 0F00" value received.
+[17:23:59.4610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:23:59.4610] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1000.
+[17:23:59.4610] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1000" value received.
+[17:24:00.4610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:00.4610] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1100.
+[17:24:00.4610] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1100" value received.
+[17:24:01.4610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:01.4610] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1200.
+[17:24:01.4620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1200" value received.
+[17:24:02.4620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:02.4620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1300.
+[17:24:02.4620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1300" value received.
+[17:24:03.4620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:03.4620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1400.
+[17:24:03.4620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1400" value received.
+[17:24:04.4620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:04.4620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1500.
+[17:24:04.4620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1500" value received.
+[17:24:05.4620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:05.4620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1600.
+[17:24:05.4620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1600" value received.
+[17:24:06.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:06.5620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1700.
+[17:24:06.5620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1700" value received.
+[17:24:07.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:07.5620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1800.
+[17:24:07.5620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1800" value received.
+[17:24:08.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:08.5620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1900.
+[17:24:08.5620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1900" value received.
+[17:24:09.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:09.5620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1A00.
+[17:24:09.5620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1A00" value received.
+[17:24:10.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:10.5620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1B00.
+[17:24:10.5620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1B00" value received.
+[17:24:11.5610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:11.5610] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1C00.
+[17:24:11.5610] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1C00" value received.
+[17:24:12.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:12.5620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1D00.
+[17:24:12.5620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1D00" value received.
+[17:24:13.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:13.5630] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1E00.
+[17:24:13.5630] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1E00" value received.
+[17:24:14.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:14.5620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1F00.
+[17:24:14.5630] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 1F00" value received.
+[17:24:15.5620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:15.5620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2000.
+[17:24:15.5630] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2000" value received.
+[17:24:16.6620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:16.6620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2100.
+[17:24:16.6620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2100" value received.
+[17:24:17.6630] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:17.6630] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2200.
+[17:24:17.6640] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2200" value received.
+[17:24:18.6620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:18.6630] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2300.
+[17:24:18.6630] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2300" value received.
+[17:24:19.6620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:19.6630] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2400.
+[17:24:19.6630] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2400" value received.
+[17:24:20.6610] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:20.6610] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2500.
+[17:24:20.6610] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2500" value received.
+[17:24:21.6620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:21.6620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2600.
+[17:24:21.6620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2600" value received.
+[17:24:22.6620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:22.6620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2700.
+[17:24:22.6620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2700" value received.
+[17:24:23.6620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:23.6630] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2800.
+[17:24:23.6630] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2800" value received.
+[17:24:24.6620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:24.6620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2900.
+[17:24:24.6620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2900" value received.
+[17:24:25.6640] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:25.6640] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2A00.
+[17:24:25.6640] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2A00" value received.
+[17:24:26.7620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:26.7620] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2B00.
+[17:24:26.7620] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2B00" value received.
+[17:24:27.7620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: 2AD1, error: nil)
+[17:24:27.7630] Normal: Updated Value of Characteristic 2AD1 to 2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2C00.
+[17:24:27.7630] Application: "2C0B 0004 0018 0000 FFFF 0000 1400 FFFF FF00 2C00" value received.
