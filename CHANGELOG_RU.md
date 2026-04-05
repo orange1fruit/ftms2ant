@@ -8,20 +8,17 @@ English version: [CHANGELOG.md](CHANGELOG.md)
 
 ## [Unreleased]
 
+## [0.0.1] - 2026-04-05
+
 ### Added
 
-- Публичная OSS-обвязка для CLI-first релиза
+- Первый публичный релиз `ftms2ant`
+- Go CLI для моста между BLE FTMS rower и Garmin в режиме `ANT+ fitness_equipment`
+- Live-деплой на Raspberry Pi 5 с systemd unit и sample config
+- Replay-режим на базе репозиторного fixture `testdata/ftms-replay.log`
 - Встроенная build metadata и команда `ftms2ant version`
-- Локальная установка toolchain через `make bootstrap-tools`
-- Сборка release artifacts для `darwin/arm64` и `linux/arm64`
-- Community health файлы, issue templates и PR template
-
-### Changed
-
-- Публичная документация переписана на английский как основную
-- Replay fixture перенесён в `testdata/ftms-replay.log`
-- Архитектурные заметки переписаны в формат публичной технической документации
-
-### Removed
-
-- Локальные исследовательские артефакты и несвязанный с Go мусор в репозитории
+- Release artifacts для `darwin/arm64` и `linux/arm64`
+- Строгая валидация YAML-конфига, более безопасное завершение transport и защита от BLE disconnect
+- Нормальное CLI-ошибочное завершение `ftmsscan`
+- Публичная документация на английском и русском
+- Community health файлы, issue templates и документация по contributor workflow

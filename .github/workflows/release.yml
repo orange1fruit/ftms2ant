@@ -1,0 +1,45 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: Install tools
+        run: make bootstrap-tools TOOLBIN="$HOME/bin"
+      - name: Verify and build release artifacts
+        run: make verify-release VERSION="$VERSION" TOOLBIN="$HOME/bin"
+      - name: Prepare release assets
+        run: |
+          mkdir -p release
+          cp dist/ftms2ant-darwin-arm64 "release/ftms2ant_${VERSION}_darwin_arm64"
+          cp dist/ftms2ant-linux-arm64 "release/ftms2ant_${VERSION}_linux_arm64"
+          shasum -a 256 release/* > release/SHA256SUMS.txt
+      - name: Upload workflow artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ftms2ant-${{ github.ref_name }}
+          path: release/*
+          if-no-files-found: error
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$VERSION" \
+            release/* \
+            --title "ftms2ant $VERSION" \
+            --generate-notes \
+            --verify-tag

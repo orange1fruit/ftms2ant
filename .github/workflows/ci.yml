@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 jobs:
-  test-linux:
+  verify-linux:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -17,8 +17,32 @@ jobs:
           go-version-file: go.mod
       - name: Install tools
         run: make bootstrap-tools TOOLBIN="$HOME/bin"
-      - name: Verify
-        run: make verify TOOLBIN="$HOME/bin"
+      - name: Verify fast
+        run: make verify-fast TOOLBIN="$HOME/bin"
+      - name: Lint
+        run: make lint TOOLBIN="$HOME/bin"
+
+  race-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: Test with race detector
+        run: go test -race ./...
+
+  vulncheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: Install tools
+        run: make bootstrap-tools TOOLBIN="$HOME/bin"
+      - name: Run govulncheck
+        run: make vulncheck TOOLBIN="$HOME/bin"
 
   test-macos:
     runs-on: macos-latest
