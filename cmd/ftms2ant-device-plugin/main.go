@@ -188,15 +188,10 @@ func (p *antUSBPlugin) serve(ctx context.Context) error {
 
 func (p *antUSBPlugin) register(ctx context.Context) error {
 	kubeletSocket := filepath.Join(p.opts.socketDir, pluginapi.KubeletSocket)
-	dialer := func(ctx context.Context, addr string) (net.Conn, error) {
-		var d net.Dialer
-		return d.DialContext(ctx, "unix", addr)
-	}
 	conn, err := grpc.DialContext(
 		ctx,
-		kubeletSocket,
+		"unix://"+kubeletSocket,
 		grpc.WithTransportCredentials(insecure.NewCredentials()),
-		grpc.WithContextDialer(dialer),
 	)
 	if err != nil {
 		return fmt.Errorf("connect kubelet socket %s: %w", kubeletSocket, err)
