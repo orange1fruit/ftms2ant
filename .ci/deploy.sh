@@ -255,6 +255,7 @@ load_image() {
   docker image inspect "$IMAGE_REF" >/dev/null \
     || die "missing local image $IMAGE_REF; run make image-build IMAGE_TAG=latest first"
   info "Loading local image $IMAGE_REF into k3s on $(ssh_target)"
+  ssh_host sudo k3s ctr images rm "$IMAGE_REF" >/dev/null 2>&1 || true
   docker save "$IMAGE_REF" | ssh_host sudo k3s ctr images import -
 }
 
