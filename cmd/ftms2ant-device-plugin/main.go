@@ -187,7 +187,7 @@ func (p *antUSBPlugin) serve(ctx context.Context) error {
 }
 
 func (p *antUSBPlugin) register(ctx context.Context) error {
-	kubeletSocket := filepath.Join(p.opts.socketDir, pluginapi.KubeletSocket)
+	kubeletSocket := filepath.Join(p.opts.socketDir, filepath.Base(pluginapi.KubeletSocket))
 	conn, err := grpc.DialContext(
 		ctx,
 		"unix://"+kubeletSocket,
