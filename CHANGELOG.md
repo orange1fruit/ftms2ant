@@ -14,7 +14,7 @@ The format is based on Keep a Changelog, and FTMS2ANT follows SemVer for tagged 
 
 - Initial public release of `ftms2ant`
 - Go CLI for bridging a BLE FTMS rower to Garmin as `ANT+ fitness_equipment`
-- Live Raspberry Pi 5 deployment target with systemd service assets and sample configuration
+- Live Raspberry Pi 5 deployment examples for Kubernetes and local foreground runs
 - Replay mode backed by the repository fixture at `testdata/ftms-replay.log`
 - Embedded build metadata and a `ftms2ant version` command
 - Release artifacts for `darwin/arm64` and `linux/arm64`

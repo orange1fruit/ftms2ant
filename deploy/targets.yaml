@@ -1,0 +1,34 @@
+# Non-secret deploy target metadata for ftms2ant.
+# Host baseline, k3s, namespaces, ServiceAccounts, and StorageClasses are owned by /Users/orangefruit/dev/infra.
+targets:
+  rpi5:
+    type: kubernetes
+    api_server: "https://192.168.88.157:6443"
+    ssh_user: "orangefruit"
+    ssh_host: "192.168.88.157"
+    node_name: "rpi5"
+    operator_context: "rpi5-admin"
+    namespace: "ftms2ant"
+    deploy_service_account: "ftms2ant-deploy"
+    stack: "ftms2ant-live"
+    kustomize_app: "k8s/overlays/rpi5"
+    storage_class: "local-path"
+    runtime_config_configmap: "ftms2ant-config"
+    ant_key_secret: "ftms2ant-antplus-network-key"
+    reports_pvc: "ftms2ant-reports"
+    image_pull_secret: "gitlab-registry"
+    image: "registry.gitlab.com/orangefruit/ftms2ant:latest"
+    device_resource: "ftms2ant.orangefruit.dev/ant-usb"
+    ant_host_path: "/dev/serial/by-id/usb-Dynastream_Innovations_ANT_USBStick2_054-if00-port0"
+    ant_container_path: "/dev/ftms2ant-ant"
+    bluez_dbus_socket: "/run/dbus/system_bus_socket"
+    local_config_file: "deploy/local/rpi5/config.yaml"
+    local_ant_key_file: "deploy/local/rpi5/antplus-network.key"
+
+requires:
+  namespaces:
+    - ftms2ant
+  service_accounts:
+    - ftms2ant-deploy
+  storage_classes:
+    - local-path

@@ -11,12 +11,12 @@ FTMS2ANT — это Go CLI, который работает как мост ме
 - Идиоматичная структура Go CLI: entrypoint'ы в `cmd/`, реализация в `internal/`
 - Детерминированный replay-режим на основе fixture `testdata/ftms-replay.log`
 - `dry-run` режим, позволяющий проверять мост без реального ANT+ network key
-- Артефакты для systemd-деплоя в `deploy/`
+- Kubernetes-деплой для RPi5 и пример локального foreground-запуска на RPi
 - CI, linting, проверка уязвимостей и secret scanning
 
 ## Поддерживаемые сценарии
 
-- Live bridge: Raspberry Pi 5, Linux/arm64, BLE через BlueZ, ANT USB stick через `/dev/ttyUSB0`
+- Live bridge: Raspberry Pi 5, Linux/arm64, BLE через BlueZ, ANT USB stick через Kubernetes device plugin или стабильный `/dev/serial/by-id/...` path
 - Development replay: macOS и Linux
 - Публичный Go library API: не предоставляется; `internal/*` намеренно остаётся приватным для приложения
 
@@ -63,13 +63,13 @@ ftms2ant replay --input testdata/ftms-replay.log --realtime
 Запустить против живого устройства:
 
 ```bash
-ftms2ant run --config /etc/ftms2ant/config.yaml
+ftms2ant run --config ./config.yaml
 ```
 
 ## Конфигурация
 
 - Пример файла: `deploy/config/ftms2ant.example.yaml`
-- Путь к live config по умолчанию: `/etc/ftms2ant/config.yaml`
+- Путь к config по умолчанию внутри container: `/etc/ftms2ant/config.yaml`
 - `ant.mode` поддерживает `dry-run` и `antplus`
 - `ant.network_key_file` обязателен только в `antplus` режиме
 - `service.report_dir` управляет каталогом для dry-run workout report и BLE trace artifacts
@@ -122,50 +122,40 @@ FTMS2ANT публикуется как CLI-приложение. Предпол�
 В репозитории есть:
 
 - sample config: `deploy/config/ftms2ant.example.yaml`
-- systemd unit: `deploy/systemd/ftms2ant.service`
+- Kubernetes manifests: `k8s/`
+- deploy target metadata: `deploy/targets.yaml`
 - архитектурные заметки: `docs/architecture_RU.md`
 
-Модель деплоя по умолчанию — выделенный пользователь `ftms2ant` на Raspberry Pi 5 с доступом к
-`dialout`, если используется ANT USB stick.
+Поддерживаемые сценарии деплоя:
 
-Рекомендуемый порядок деплоя:
+- Kubernetes на RPi5: [docs/deploy-kubernetes_RU.md](docs/deploy-kubernetes_RU.md)
+- Локальный foreground-запуск на RPi: [docs/deploy-rpi-local_RU.md](docs/deploy-rpi-local_RU.md)
 
-1. Собрать Linux/arm64 артефакт на машине разработки:
+Собрать и опубликовать RPi5 image:
 
 ```bash
-make release-artifacts VERSION=1.0.0
+make image-build IMAGE_TAG=latest
+make image-push IMAGE_TAG=latest
 ```
 
-2. Скопировать бинарник, sample config и systemd unit на Pi:
+Задеплоить в Kubernetes:
 
 ```bash
-scp dist/ftms2ant-linux-arm64 pi:/tmp/ftms2ant
-scp deploy/config/ftms2ant.example.yaml pi:/tmp/config.yaml
-scp deploy/systemd/ftms2ant.service pi:/tmp/ftms2ant.service
+./.ci/deploy.sh check --target rpi5 ftms2ant-live
+./.ci/deploy.sh apply --target rpi5 ftms2ant-live
+./.ci/deploy.sh verify --target rpi5 ftms2ant-live
 ```
 
-3. Установить сервисного пользователя, файлы и unit на Pi:
+Kubernetes-деплой использует app-owned device plugin для ANT stick и монтирует host BlueZ D-Bus
+для BLE. Runtime config, ANT+ key и host backups лежат в ignored `deploy/local/`.
+
+При миграции со старого host service останови его перед первым Kubernetes apply и удаляй только
+после проверки Pod:
 
 ```bash
-sudo groupadd --system ftms2ant || true
-sudo useradd --system --gid ftms2ant --groups dialout --home /var/lib/ftms2ant --create-home --shell /usr/sbin/nologin ftms2ant || true
-sudo install -d -m 0755 /etc/ftms2ant /var/lib/ftms2ant /var/lib/ftms2ant/reports
-sudo chown -R ftms2ant:ftms2ant /var/lib/ftms2ant
-sudo install -m 0755 /tmp/ftms2ant /usr/local/bin/ftms2ant
-sudo install -m 0644 /tmp/ftms2ant.service /etc/systemd/system/ftms2ant.service
-sudo install -m 0644 /tmp/config.yaml /etc/ftms2ant/config.yaml
-sudo systemctl daemon-reload
-sudo systemctl enable --now ftms2ant
-```
-
-4. Для live ANT+ broadcasting положить network key в `/etc/ftms2ant/antplus-network.key`, выставить `ant.mode: "antplus"` и использовать абсолютный `service.report_dir`, например `/var/lib/ftms2ant/reports`.
-
-5. Для обновления заменить `/usr/local/bin/ftms2ant`, затем выполнить:
-
-```bash
-sudo systemctl restart ftms2ant
-sudo systemctl status ftms2ant --no-pager
-journalctl -u ftms2ant -n 50 --no-pager
+./.ci/deploy.sh stop-host --target rpi5 ftms2ant-live
+./.ci/deploy.sh backup-host --target rpi5 ftms2ant-live
+CONFIRM_CLEANUP=delete-ftms2ant-host-deploy ./.ci/deploy.sh cleanup-host --target rpi5 ftms2ant-live
 ```
 
 ## Безопасность и лицензия

@@ -200,7 +200,7 @@ ant:
   serial_path: %q
   baud_rate: %d
   mode: %q
-  network_key_file: "/etc/ftms2ant/antplus-network.key"
+  network_key_file: "./antplus-network.key"
   device_number: %d
   transmission_type: 0x%02X
   manufacturer_id: %d

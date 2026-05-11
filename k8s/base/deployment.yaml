@@ -1,0 +1,91 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ftms2ant
+  labels:
+    app.kubernetes.io/name: ftms2ant
+    app.kubernetes.io/part-of: ftms2ant
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: ftms2ant
+      app.kubernetes.io/part-of: ftms2ant
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: ftms2ant
+        app.kubernetes.io/part-of: ftms2ant
+    spec:
+      automountServiceAccountToken: false
+      imagePullSecrets:
+        - name: gitlab-registry
+      containers:
+        - name: ftms2ant
+          image: registry.gitlab.com/orangefruit/ftms2ant:latest
+          imagePullPolicy: Always
+          command:
+            - /usr/local/bin/ftms2ant
+          args:
+            - run
+            - --config
+            - /etc/ftms2ant/config.yaml
+          env:
+            - name: DBUS_SYSTEM_BUS_ADDRESS
+              value: unix:path=/run/dbus/system_bus_socket
+          securityContext:
+            runAsUser: 0
+            runAsGroup: 0
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          resources:
+            requests:
+              cpu: 20m
+              memory: 64Mi
+              ftms2ant.orangefruit.dev/ant-usb: "1"
+            limits:
+              memory: 256Mi
+              ftms2ant.orangefruit.dev/ant-usb: "1"
+          volumeMounts:
+            - name: config
+              mountPath: /etc/ftms2ant/config.yaml
+              subPath: config.yaml
+              readOnly: true
+            - name: ant-key
+              mountPath: /etc/ftms2ant/antplus-network.key
+              subPath: antplus-network.key
+              readOnly: true
+            - name: reports
+              mountPath: /var/lib/ftms2ant/reports
+            - name: dbus-system
+              mountPath: /run/dbus/system_bus_socket
+              readOnly: true
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: config
+          configMap:
+            name: ftms2ant-config
+            items:
+              - key: config.yaml
+                path: config.yaml
+        - name: ant-key
+          secret:
+            secretName: ftms2ant-antplus-network-key
+            items:
+              - key: antplus-network.key
+                path: antplus-network.key
+        - name: reports
+          persistentVolumeClaim:
+            claimName: ftms2ant-reports
+        - name: dbus-system
+          hostPath:
+            path: /run/dbus/system_bus_socket
+            type: Socket
+        - name: tmp
+          emptyDir: {}

@@ -14,7 +14,7 @@ ant:
   serial_path: "/dev/ttyUSB0"
   baud_rate: 115200
   mode: "dry-run"
-  network_key_file: "/etc/ftms2ant/antplus-network.key"
+  network_key_file: "./antplus-network.key"
   device_number: 45001
   transmission_type: 0x05
   manufacturer_id: 255

@@ -38,7 +38,7 @@ FTMS2ANT разделён на небольшое число внутренни�
 - CLI `ftms2ant`
 - YAML-схема конфигурации
 - release artifacts
-- deployment assets в `deploy/`
+- deployment assets в `deploy/` и `k8s/`
 
 Всё под `internal/` является приватной деталью реализации.
 
@@ -68,9 +68,13 @@ FTMS2ANT разделён на небольшое число внутренни�
 
 - Live target: Raspberry Pi 5 на Linux/arm64
 - BLE stack: BlueZ
-- ANT transport: USB stick на `/dev/ttyUSB0`
-- Путь к конфигу: `/etc/ftms2ant/config.yaml`
-- Service model: выделенный пользователь `ftms2ant` под systemd
+- ANT transport в Kubernetes: app-owned device plugin публикует `ftms2ant.orangefruit.dev/ant-usb`
+- ANT path в application container: `/dev/ftms2ant-ant`
+- Путь к config в application container: `/etc/ftms2ant/config.yaml`
+- Service model: Kubernetes Deployment плюс device-plugin DaemonSet
+
+Локальный RPi пример запускает бинарь в foreground и напрямую использует host
+`/dev/serial/by-id/...` ANT path. Он не устанавливает systemd service.
 
 ## Работа с ANT+ ключом
 

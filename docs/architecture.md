@@ -39,7 +39,7 @@ The intended public surface is:
 - the `ftms2ant` CLI
 - the YAML configuration schema
 - release artifacts
-- deployment assets in `deploy/`
+- deployment assets in `deploy/` and `k8s/`
 
 Everything under `internal/` is private implementation detail.
 
@@ -69,9 +69,13 @@ devices during diagnostics. It is not part of the stable end-user surface.
 
 - Live target: Raspberry Pi 5 on Linux/arm64
 - BLE stack: BlueZ
-- ANT transport: USB stick on `/dev/ttyUSB0`
-- Config path: `/etc/ftms2ant/config.yaml`
-- Service model: dedicated `ftms2ant` user under systemd
+- ANT transport in Kubernetes: app-owned device plugin exposes `ftms2ant.orangefruit.dev/ant-usb`
+- ANT path in the application container: `/dev/ftms2ant-ant`
+- Config path in the application container: `/etc/ftms2ant/config.yaml`
+- Service model: Kubernetes Deployment plus device-plugin DaemonSet
+
+The local RPi example runs the binary in the foreground and uses the host
+`/dev/serial/by-id/...` ANT path directly. It does not install a systemd service.
 
 ## ANT+ Key Handling
 

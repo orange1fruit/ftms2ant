@@ -1,0 +1,62 @@
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: ftms2ant-device-plugin
+  labels:
+    app.kubernetes.io/name: ftms2ant-device-plugin
+    app.kubernetes.io/part-of: ftms2ant
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: ftms2ant-device-plugin
+      app.kubernetes.io/part-of: ftms2ant
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: ftms2ant-device-plugin
+        app.kubernetes.io/part-of: ftms2ant
+    spec:
+      automountServiceAccountToken: false
+      nodeSelector:
+        kubernetes.io/os: linux
+      containers:
+        - name: device-plugin
+          image: registry.gitlab.com/orangefruit/ftms2ant:latest
+          imagePullPolicy: Always
+          command:
+            - /usr/local/bin/ftms2ant-device-plugin
+          args:
+            - --resource-name=ftms2ant.orangefruit.dev/ant-usb
+            - --device-id=antusb0
+            - --host-path=/dev/serial/by-id/usb-Dynastream_Innovations_ANT_USBStick2_054-if00-port0
+            - --probe-path=/host/dev/serial/by-id/usb-Dynastream_Innovations_ANT_USBStick2_054-if00-port0
+            - --container-path=/dev/ftms2ant-ant
+          securityContext:
+            runAsUser: 0
+            runAsGroup: 0
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          resources:
+            requests:
+              cpu: 5m
+              memory: 32Mi
+            limits:
+              memory: 128Mi
+          volumeMounts:
+            - name: device-plugin
+              mountPath: /var/lib/kubelet/device-plugins
+            - name: host-dev
+              mountPath: /host/dev
+              readOnly: true
+      volumes:
+        - name: device-plugin
+          hostPath:
+            path: /var/lib/kubelet/device-plugins
+            type: Directory
+        - name: host-dev
+          hostPath:
+            path: /dev
+            type: Directory

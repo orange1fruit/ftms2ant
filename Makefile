@@ -2,6 +2,10 @@ SHELL := /bin/sh
 
 GO ?= go
 GOFILES := $(shell find cmd internal -type f -name '*.go' | sort)
+IMAGE ?= registry.gitlab.com/orangefruit/ftms2ant
+IMAGE_TAG ?= latest
+IMAGE_REF := $(IMAGE):$(IMAGE_TAG)
+PLATFORM ?= linux/arm64
 TOOLBIN ?= $(CURDIR)/.tools/bin
 GOLANGCI_LINT ?= $(TOOLBIN)/golangci-lint
 GOVULNCHECK ?= $(TOOLBIN)/govulncheck
@@ -15,7 +19,7 @@ BUILD_DATE ?= $(shell date -u +"%Y-%m-%dT%H:%M:%SZ")
 BUILDINFO_PKG := github.com/orange1fruit/ftms2ant/internal/buildinfo
 LDFLAGS := -X '$(BUILDINFO_PKG).version=$(VERSION)' -X '$(BUILDINFO_PKG).commit=$(COMMIT)' -X '$(BUILDINFO_PKG).date=$(BUILD_DATE)'
 
-.PHONY: bootstrap-tools fmtcheck test lint vulncheck secretcheck verify-fast verify securitylab build build-ftms2ant build-ftmsscan verify-release release-artifacts clean
+.PHONY: bootstrap-tools fmtcheck test lint vulncheck secretcheck verify-fast verify securitylab build build-ftms2ant build-ftmsscan build-device-plugin image-build image-push k8s-render verify-release release-artifacts clean
 
 bootstrap-tools:
 	@mkdir -p "$(TOOLBIN)"
@@ -55,7 +59,7 @@ verify: verify-fast lint vulncheck
 securitylab:
 	uv run --script scripts/security/run_security_lab.py
 
-build: build-ftms2ant build-ftmsscan
+build: build-ftms2ant build-ftmsscan build-device-plugin
 
 build-ftms2ant:
 	@mkdir -p dist
@@ -65,6 +69,23 @@ build-ftmsscan:
 	@mkdir -p dist
 	$(GO) build -trimpath -ldflags "$(LDFLAGS)" -o dist/ftmsscan ./cmd/ftmsscan
 
+build-device-plugin:
+	@mkdir -p dist
+	$(GO) build -trimpath -o dist/ftms2ant-device-plugin ./cmd/ftms2ant-device-plugin
+
+image-build:
+	docker build --platform "$(PLATFORM)" \
+		--build-arg VERSION="$(VERSION)" \
+		--build-arg COMMIT="$(COMMIT)" \
+		--build-arg BUILD_DATE="$(BUILD_DATE)" \
+		-t "$(IMAGE_REF)" .
+
+image-push:
+	docker push "$(IMAGE_REF)"
+
+k8s-render:
+	kubectl kustomize k8s/overlays/rpi5
+
 verify-release: verify secretcheck
 	$(GO) test -race ./...
 	$(MAKE) release-artifacts VERSION=$(VERSION) COMMIT=$(COMMIT) BUILD_DATE=$(BUILD_DATE)
@@ -73,6 +94,7 @@ release-artifacts:
 	@mkdir -p dist
 	GOOS=darwin GOARCH=arm64 $(GO) build -trimpath -ldflags "$(LDFLAGS)" -o dist/ftms2ant-darwin-arm64 ./cmd/ftms2ant
 	GOOS=linux GOARCH=arm64 $(GO) build -trimpath -ldflags "$(LDFLAGS)" -o dist/ftms2ant-linux-arm64 ./cmd/ftms2ant
+	GOOS=linux GOARCH=arm64 $(GO) build -trimpath -o dist/ftms2ant-device-plugin-linux-arm64 ./cmd/ftms2ant-device-plugin
 
 clean:
 	rm -rf dist

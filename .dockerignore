@@ -1,0 +1,13 @@
+.git
+.codex
+.example
+.idea
+.tools
+.venv
+deploy/local
+dist
+reports
+bin
+*.test
+coverage.*
+*.out

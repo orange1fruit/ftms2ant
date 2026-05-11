@@ -37,7 +37,9 @@ go.work.sum
 .idea/
 .tools/
 .venv/
+.codex/
 .example/
+deploy/local/
 bin/
 dist/
 reports/

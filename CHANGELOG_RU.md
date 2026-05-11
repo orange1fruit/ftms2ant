@@ -14,7 +14,7 @@ English version: [CHANGELOG.md](CHANGELOG.md)
 
 - Первый публичный релиз `ftms2ant`
 - Go CLI для моста между BLE FTMS rower и Garmin в режиме `ANT+ fitness_equipment`
-- Live-деплой на Raspberry Pi 5 с systemd unit и sample config
+- Примеры live-деплоя на Raspberry Pi 5 для Kubernetes и локального foreground-запуска
 - Replay-режим на базе репозиторного fixture `testdata/ftms-replay.log`
 - Встроенная build metadata и команда `ftms2ant version`
 - Release artifacts для `darwin/arm64` и `linux/arm64`
