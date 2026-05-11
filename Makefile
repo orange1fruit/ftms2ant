@@ -15,7 +15,7 @@ BUILD_DATE ?= $(shell date -u +"%Y-%m-%dT%H:%M:%SZ")
 BUILDINFO_PKG := github.com/orange1fruit/ftms2ant/internal/buildinfo
 LDFLAGS := -X '$(BUILDINFO_PKG).version=$(VERSION)' -X '$(BUILDINFO_PKG).commit=$(COMMIT)' -X '$(BUILDINFO_PKG).date=$(BUILD_DATE)'
 
-.PHONY: bootstrap-tools fmtcheck test lint vulncheck secretcheck verify-fast verify build build-ftms2ant build-ftmsscan verify-release release-artifacts clean
+.PHONY: bootstrap-tools fmtcheck test lint vulncheck secretcheck verify-fast verify securitylab build build-ftms2ant build-ftmsscan verify-release release-artifacts clean
 
 bootstrap-tools:
 	@mkdir -p "$(TOOLBIN)"
@@ -51,6 +51,9 @@ verify-fast: fmtcheck
 	$(MAKE) test
 
 verify: verify-fast lint vulncheck
+
+securitylab:
+	uv run --script scripts/security/run_security_lab.py
 
 build: build-ftms2ant build-ftmsscan
 
