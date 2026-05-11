@@ -2,7 +2,7 @@ SHELL := /bin/sh
 
 GO ?= go
 GOFILES := $(shell find cmd internal -type f -name '*.go' | sort)
-IMAGE ?= registry.gitlab.com/orangefruit/ftms2ant
+IMAGE ?= ghcr.io/orange1fruit/ftms2ant
 IMAGE_TAG ?= latest
 IMAGE_REF := $(IMAGE):$(IMAGE_TAG)
 PLATFORM ?= linux/arm64

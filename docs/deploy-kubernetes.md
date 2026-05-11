@@ -11,7 +11,7 @@ storage class.
 ## Runtime Contract
 
 - Namespace: `ftms2ant`
-- Image: `registry.gitlab.com/orangefruit/ftms2ant:latest`
+- Image: `ghcr.io/orange1fruit/ftms2ant:latest`
 - ConfigMap: `ftms2ant-config`
 - ANT+ key Secret: `ftms2ant-antplus-network-key`
 - Reports PVC: `ftms2ant-reports`
@@ -58,6 +58,12 @@ make image-push IMAGE_TAG=latest
 ```
 
 The Docker runtime image uses `scratch`; both binaries are built with `CGO_ENABLED=0`.
+
+For a private or not-yet-published image, load the locally built image directly into k3s:
+
+```bash
+./.ci/deploy.sh load-image --target rpi5 ftms2ant-live
+```
 
 ## Deploy
 

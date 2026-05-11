@@ -10,7 +10,7 @@ English version: [deploy-kubernetes.md](deploy-kubernetes.md)
 ## Runtime Contract
 
 - Namespace: `ftms2ant`
-- Image: `registry.gitlab.com/orangefruit/ftms2ant:latest`
+- Image: `ghcr.io/orange1fruit/ftms2ant:latest`
 - ConfigMap: `ftms2ant-config`
 - Secret с ANT+ key: `ftms2ant-antplus-network-key`
 - PVC для reports: `ftms2ant-reports`
@@ -57,6 +57,12 @@ make image-push IMAGE_TAG=latest
 ```
 
 Runtime Docker image использует `scratch`; оба бинаря собираются с `CGO_ENABLED=0`.
+
+Если image приватный или ещё не опубликован, загрузи локально собранный image напрямую в k3s:
+
+```bash
+./.ci/deploy.sh load-image --target rpi5 ftms2ant-live
+```
 
 ## Деплой
 

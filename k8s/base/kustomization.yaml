@@ -7,5 +7,5 @@ resources:
   - reports-pvc.yaml
 
 images:
-  - name: registry.gitlab.com/orangefruit/ftms2ant
+  - name: ghcr.io/orange1fruit/ftms2ant
     newTag: latest

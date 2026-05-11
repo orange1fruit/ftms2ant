@@ -21,8 +21,8 @@ spec:
         kubernetes.io/os: linux
       containers:
         - name: device-plugin
-          image: registry.gitlab.com/orangefruit/ftms2ant:latest
-          imagePullPolicy: Always
+          image: ghcr.io/orange1fruit/ftms2ant:latest
+          imagePullPolicy: IfNotPresent
           command:
             - /usr/local/bin/ftms2ant-device-plugin
           args:

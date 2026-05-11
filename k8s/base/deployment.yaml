@@ -20,12 +20,10 @@ spec:
         app.kubernetes.io/part-of: ftms2ant
     spec:
       automountServiceAccountToken: false
-      imagePullSecrets:
-        - name: gitlab-registry
       containers:
         - name: ftms2ant
-          image: registry.gitlab.com/orangefruit/ftms2ant:latest
-          imagePullPolicy: Always
+          image: ghcr.io/orange1fruit/ftms2ant:latest
+          imagePullPolicy: IfNotPresent
           command:
             - /usr/local/bin/ftms2ant
           args:

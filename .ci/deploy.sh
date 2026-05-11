@@ -12,6 +12,7 @@ Usage:
   ./.ci/deploy.sh check --target rpi5 ftms2ant-live
   ./.ci/deploy.sh apply --target rpi5 ftms2ant-live
   ./.ci/deploy.sh verify --target rpi5 ftms2ant-live
+  ./.ci/deploy.sh load-image --target rpi5 ftms2ant-live
   ./.ci/deploy.sh stop-host --target rpi5 ftms2ant-live
   ./.ci/deploy.sh backup-host --target rpi5 ftms2ant-live
   CONFIRM_CLEANUP=delete-ftms2ant-host-deploy ./.ci/deploy.sh cleanup-host --target rpi5 ftms2ant-live
@@ -113,7 +114,25 @@ ssh_host() {
 }
 
 registry_credentials_available() {
-  [[ -n "${GITLAB_REGISTRY_USERNAME:-}" && -n "${GITLAB_REGISTRY_PASSWORD:-}" ]]
+  [[ -n "${REGISTRY_USERNAME:-}" && -n "${REGISTRY_PASSWORD:-}" ]] \
+    || [[ -n "${GITLAB_REGISTRY_USERNAME:-}" && -n "${GITLAB_REGISTRY_PASSWORD:-}" ]]
+}
+
+registry_username() {
+  printf '%s\n' "${REGISTRY_USERNAME:-${GITLAB_REGISTRY_USERNAME:-}}"
+}
+
+registry_password() {
+  printf '%s\n' "${REGISTRY_PASSWORD:-${GITLAB_REGISTRY_PASSWORD:-}}"
+}
+
+image_registry_server() {
+  local first
+  first="${IMAGE_REF%%/*}"
+  case "$first" in
+    *.*|*:*|localhost) printf '%s\n' "$first" ;;
+    *) printf 'docker.io\n' ;;
+  esac
 }
 
 config_has_real_device_address() {
@@ -171,7 +190,7 @@ check_registry_pull_secret_or_credentials() {
   if registry_credentials_available; then
     return 0
   fi
-  die "missing image pull secret $IMAGE_PULL_SECRET in namespace $NAMESPACE; set GITLAB_REGISTRY_USERNAME and GITLAB_REGISTRY_PASSWORD to create it during apply"
+  die "missing image pull secret $IMAGE_PULL_SECRET in namespace $NAMESPACE; set REGISTRY_USERNAME and REGISTRY_PASSWORD to create it during apply"
 }
 
 check_cluster() {
@@ -220,12 +239,23 @@ apply_runtime_inputs() {
 
   if [[ -n "$IMAGE_PULL_SECRET" ]] && registry_credentials_available; then
     kubectl_ns create secret docker-registry "$IMAGE_PULL_SECRET" \
-      --docker-server=registry.gitlab.com \
-      --docker-username="$GITLAB_REGISTRY_USERNAME" \
-      --docker-password="$GITLAB_REGISTRY_PASSWORD" \
+      --docker-server="$(image_registry_server)" \
+      --docker-username="$(registry_username)" \
+      --docker-password="$(registry_password)" \
       --dry-run=client \
       -o yaml | kubectl_ctx apply -f -
   fi
+}
+
+load_image() {
+  load_target
+  require_stack
+  need_cmd docker
+  need_cmd ssh
+  docker image inspect "$IMAGE_REF" >/dev/null \
+    || die "missing local image $IMAGE_REF; run make image-build IMAGE_TAG=latest first"
+  info "Loading local image $IMAGE_REF into k3s on $(ssh_target)"
+  docker save "$IMAGE_REF" | ssh_host sudo k3s ctr images import -
 }
 
 wait_for_device_resource() {
@@ -360,6 +390,10 @@ case "$cmd" in
   verify)
     parse_target_args "$@"
     verify_deploy
+    ;;
+  load-image)
+    parse_target_args "$@"
+    load_image
     ;;
   stop-host)
     parse_target_args "$@"
